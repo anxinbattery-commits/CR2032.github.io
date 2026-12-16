@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EU Battery Regulation - CR2032</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f7f9fb;
+            color: #222;
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+        /* 语言切换按钮 */
+       .lang-bar{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    margin-bottom:20px;
+}
+.lang-select{
+    font:inherit;
+    font-size:14px;
+    padding:7px 36px 7px 12px;
+    border:1px solid #2b6cb0;
+    border-radius:6px;
+    background-color:#fff;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><path d='M0 0l5 5 5-5' fill='none' stroke='%232b6cb0' stroke-width='1.6'/></svg>");
+    background-repeat:no-repeat;
+    background-position:right 12px center;
+    color:#2b6cb0;
+    cursor:pointer;
+    appearance:none;
+    -webkit-appearance:none;
+    box-shadow:0 1px 2px rgba(0,0,0,.05);
+}
+.lang-select:focus{
+    outline:2px solid #90cdf4;
+    outline-offset:1px;
+}
+
+        h1 {
+            font-size: 22px;
+            color: #1a365d;
+            margin-bottom: 8px;
+        }
+        h2 {
+            font-size: 18px;
+            margin: 28px 0 12px;
+            color: #2d3748;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 6px;
+        }
+        h3 {
+            font-size: 16px;
+            margin: 20px 0 10px;
+            color: #2d3748;
+        }
+        p {
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 22px;
+            margin-bottom: 14px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0 20px;
+        }
+        table th, table td {
+            border: 1px solid #cbd5e0;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        table th {
+            background-color: #edf2f7;
+        }
+        .meta-block {
+            background-color: #f7fafc;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin:12px 0 20px;
+        }
+        .warning-block {
+            background-color: #fff5f5;
+            border-left:4px solid #e53e3e;
+            padding:14px 18px;
+            border-radius: 6px;
+            margin:16px 0;
+        }
+        .caution-block {
+            background-color: #fffaf0;
+            border-left:4px solid #dd6b20;
+            padding:14px 18px;
+            border-radius: 6px;
+            margin:16px 0;
+        }
+        .footer-note {
+            margin-top:40px;
+            font-size: 14px;
+            color:#4a5568;
+            border-top:1px solid #e2e8f0;
+            padding-top:20px;
+        }
+        /* 电池标识图标样式 */
+        .mark-icons{
+            display:flex;
+            justify-content:flex-start;
+            align-items:center;
+            gap:32px;
+            margin:12px 0 16px;
+            flex-wrap:wrap;
+        }
+        .mark-img{
+            height:70px;
+            width:auto;
+            object-fit:contain;
+        }
+        .symbol-small{
+            height:28px;
+            width:auto;
+            vertical-align:middle;
+            margin-right:8px;
+        }
+        .pdf-link-list{
+            margin-top:20px;
+        }
+        .pdf-link-list a{
+            color:#2b6cb0;
+            text-decoration:none;
+        }
+        .pdf-link-list a:hover{
+            text-decoration:underline;
+        }
+        @media(max-width:640px){
+            .container{
+                padding:22px 18px;
+            }
+            h1{
+                font-size:19px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- 语言切换按钮区域 -->
+    <div class="lang-bar">
+    <select id="langSelect" class="lang-select">
+        <option value="en">English</option>
+        <option value="zh">中文</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+    </select>
+</div>
+
+    <h1 data-i18n="title">BATTERY INFORMATIONS FOR EU REGULATION</h1>
+    <p><strong data-i18n="subTitle">CR2032 Li‑MnO₂ Button Battery (non‑rechargeable)</strong></p>
+    <p data-i18n="complianceLine">Compliant with Regulation (EU) 2023/1542 - Manufacturer: Luoyang Anxin &amp; Wuhan Lixin New Energy Technology Co., Ltd.</p>
+
+    <h2 data-i18n="generalInfo">General information</h2>
+    <div class="meta-block">
+        <p><strong data-i18n="batName">Battery Name:</strong> <span data-i18n="batNameVal">Li‑MnO₂ Button Cell (non‑rechargeable)</span></p>
+        <p><strong data-i18n="cat">Category:</strong> <span data-i18n="catVal">Portable battery</span></p>
+        <p><strong data-i18n="chem">Chemistry System:</strong> <span>Li‑MnO₂</span></p>
+        <p><strong data-i18n="model">Model:</strong> <span>CR2032</span></p>
+        <p><strong data-i18n="volt">Nominal Voltage:</strong> <span>3.0V</span></p>
+        <p><strong data-i18n="shelf">Shelf Life:</strong> <span data-i18n="shelfVal">One year after delivery under normal storage, 98% of initial capacity maintained</span></p>
+        <p><strong data-i18n="origin">Country of Origin:</strong> <span data-i18n="originVal">China</span></p>
+        <p><strong data-i18n="weight">Approx. Weight:</strong> <span data-i18n="weightVal">2.6‑2.8g (only for reference)</span></p>
+        <p><strong data-i18n="brand">Trade/Brand name:</strong> <span>ETEnergy/No‑brand/OEM brands</span></p>
+    </div>
+
+    <h3 data-i18n="mfr">Manufacturer</h3>
+    <div class="meta-block">
+        <p><strong data-i18n="mfrName">Manufacture Name:</strong> Luoyang Anxin New Energy Technology Co., Ltd. AND Wuhan Lixin New Energy Technology Co., Ltd.</p>
+        <p><strong data-i18n="addr">Address:</strong> Anxin Industrial Park, Dongdajiao Village, Dianzhuang Town, Luolong District, Luoyang City, Henan Province, P.R. China AND Wuhan Huangpi Qianchuan Industrial Park</p>
+        <p><strong data-i18n="zip">Post Code:</strong> 471942</p>
+        <p><strong>E‑mail:</strong> hl448925760@gmail.com</p>
+    </div>
+
+    <h2 data-i18n="charSheet">Battery characteristics data sheet</h2>
+    <table>
+        <thead>
+        <tr>
+            <th data-i18n="cap">Capacity</th>
+            <th>MAD</th>
+            <th data-i18n="appDur">Application duration</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>210mAh / 0.63Wh</td>
+            <td>1050hours</td>
+            <td>70hours</td>
+        </tr>
+        <tr>
+            <td>240mAh / 0.72Wh</td>
+            <td>1200hours</td>
+            <td>80hours</td>
+        </tr>
+        </tbody>
+    </table>
+    <p><em data-i18n="testCond1">Capacity &amp; MAD test condition: 15kΩ continuously to 2.0V @ 20±2℃</em></p>
+    <p><em data-i18n="testCond2">Application‑Electronic key: 10mA 5s on, 55s off 24h/day to 1.8V @ 20±2℃</em></p>
+
+    <h2 data-i18n="hazSub">Hazardous Substances Statement</h2>
+    <p><strong data-i18n="hazCompl">Hazardous Substances Compliance Statement</strong></p>
+    <p data-i18n="hazComplDesc">This product complies with the heavy metal concentration limits set out in Annex I of EU Regulation (EU) 2023/1542:</p>
+    <ul>
+        <li>Mercury (Hg):</li>
+        <li>Cadmium (Cd):</li>
+        <li>Lead (Pb):</li>
+    </ul>
+
+    <p><strong data-i18n="extAgent">Usable extinguishing agent</strong><br>
+        <span data-i18n="extAgentVal">Plenty of water, dry chemical powder or carbon dioxide.</span></p>
+
+    <p><strong data-i18n="rawMat">Critical raw materials</strong><br>
+        Lithium, Manganese, Graphite</p>
+
+    <h2 data-i18n="marking">Marking</h2>
+    <div class="mark-icons">
+      <img src="CE.png" alt="CE mark" class="mark-img">
+      <img src="cross‑wheelbin.png" alt="Crossed‑out wheeled bin" class="mark-img">
+      <img src="no‑children.png" alt="Keep out of reach of children" class="mark-img">
+      <img src="no‑recharge.png" alt="Do not recharge battery" class="mark-img">
+    </div>
+    <p><strong data-i18n="warnKid">KEEP OUT OF REACH OF CHILDREN</strong>‑ <span data-i18n="warnKidText">Swallowing can lead to chemical burns, perforation of soft tissue, and death. Severe burns can occur within 2 hours of ingestion. Seek medical attention immediately</span></p>
+
+
+    <h2 data-i18n="warnCaution">Warning &amp; Caution</h2>
+    <div class="warning-block">
+        <strong data-i18n="warning">WARNING</strong>
+        <ul>
+            <li data-i18n="w1">Since the battery is not designed to be charged, there are risks of electrolyte leakage or causing damage to the device if the battery is charged.</li>
+            <li data-i18n="w2">The battery shall be installed with its '+' and '-' polarity in correct position, otherwise may cause the battery to be charged or overdischarged.</li>
+            <li data-i18n="w3">Short‑circuiting, heating, disposing of in fire and disassembling the battery are prohibited.</li>
+            <li data-i18n="w4">Battery cannot be forced discharge, which leads to excess internal gas generation and may result in bulging, leakage and explosion.</li>
+            <li data-i18n="w5">New and used batteries cannot be mixed at the same time; when replacing batteries, it is recommended to replace all with the same brand type.</li>
+            <li data-i18n="w6">Exhausted batteries should be removed from compartment to prevent over‑discharge, which causes leakage and damage to the device.</li>
+            <li data-i18n="w7">Direct soldering is not allowed, which will damage the battery.</li>
+            <li data-i18n="w8">Keep the battery out of the reach of children to prevent swallowing; in case of accident should contact physician at once.</li>
+            <li data-i18n="w9">The battery should not be dismantled and deformed.</li>
+            <li data-i18n="w10">Do not store or carry batteries with metal objects (keys, coins, etc.) to avoid short‑circuit.</li>
+            <li data-i18n="w11">Do not immerse batteries in water or expose them to high humidity.</li>
+            <li data-i18n="w12">Do not attempt to modify or solder the battery directly.</li>
+            <li data-i18n="w13">If battery leakage occurs, avoid contact with skin and eyes. In case of contact, flush with plenty of water and seek medical advice immediately.</li>
+        </ul>
+    </div>
+
+    <div class="caution-block">
+        <strong data-i18n="caution">CAUTION</strong>
+        <ul>
+            <li data-i18n="c1">If a battery leaks and materials contact eyes, flush immediately with running water for at least 15 minutes. Consult an ophthalmologist at once.</li>
+            <li data-i18n="c2">If battery emits an odor, fever, discoloration, deformation or any abnormal phenomena appear in the process of use/storage, remove the battery immediately from the device and dispose of the battery.</li>
+            <li data-i18n="c3">Do not mix batteries of different types, brands, or significantly different capacities.</li>
+            <li data-i18n="c4">Avoid exposing batteries to extreme heat (e.g., direct sunlight, radiators).</li>
+        </ul>
+    </div>
+
+    <h2 data-i18n="wasteTitle">Information on Prevention and Management of Waste Batteries for Primary Batteries</h2>
+    <p data-i18n="wasteIntro">In accordance with the requirements of the EU Battery Directive and the Waste Framework Directive, for primary (non‑rechargeable) batteries supplied within the territory of an EU Member State, producers or their authorised producer responsibility organisations shall make the following information available to end‑users and distributors:</p>
+
+    <h3 data-i18n="secA">(a) Role of end‑users in waste prevention</h3>
+    <p data-i18n="secAText">Follow the device manufacturer’s instructions for correct battery insertion and usage. Avoid storing or using batteries in extreme temperatures or high humidity. Remove batteries from devices that will not be used for an extended period to prevent leakage or unnecessary discharge. Primary batteries are not rechargeable; do not attempt to recharge them, as this may cause leakage or rupture. When the battery is depleted, encourage users to bring it to designated collection points to enable potential material recovery or recycling.</p>
+
+    <h3 data-i18n="secB">(b) Role of end‑users in separate collection (Article 64)</h3>
+    <p data-i18n="secBText">End‑users are obliged to separate spent batteries from other household waste. Do not discard batteries in unsorted municipal waste or litter them. Separate collection facilitates proper treatment and resource recovery (e.g., zinc, manganese, steel, lithium), aligning with EU environmental objectives.</p>
+
+    <h3 data-i18n="secC">(c) Separate collection, take‑back and collection points, preparation for reuse, repurposing and treatment</h3>
+    <p data-i18n="secCText">Spent batteries can be returned via: collection bins at retail points; municipal recycling centres; designated battery collection points. Collected batteries will undergo sorting, pre‑treatment (including neutralisation of electrolyte), and material recycling. Reuse or repurposing is generally not applicable for primary batteries, but material recovery is maximised.</p>
+
+    <h3 data-i18n="secD">(d) Safety instructions to handle waste batteries</h3>
+    <p data-i18n="secDText">Avoid storing waste batteries together with metal objects to prevent short‑circuiting. If a battery shows signs of leakage (e.g., white or crystalline residue), deformation, or overheating, handle it with protective gloves and store it separately in a plastic bag. Never dispose of batteries in fire, as this may cause explosion or release of hazardous fumes. Keep batteries out of reach of children. If swallowed, seek medical attention immediately.</p>
+
+    <h3 data-i18n="secE">(e) Meaning of labels and symbols (Article 13)</h3>
+    <ul>
+        <li>
+          <img src="./icons/cross-wheelbin.png" alt="Crossed‑out wheeled bin" class="symbol-small">
+          <strong data-i18n="sym1">Crossed‑out wheeled bin symbol:</strong> <span data-i18n="sym1Text">Indicates that the battery should not be disposed of with unsorted household waste; it must be separately collected.</span>
+        </li>
+        <li>
+          <img src="./icons/ce-mark.png" alt="CE marking" class="symbol-small">
+          <strong data-i18n="sym2">CE marking:</strong> <span data-i18n="sym2Text">Indicates that the battery (or the device it is intended for) complies with applicable EU health, safety, and environmental protection requirements.</span>
+        </li>
+        <li>
+          <img src="./icons/keep-away-children.png" alt="Keep out of reach of children symbol" class="symbol-small">
+          <strong data-i18n="sym3">Keep out of reach of children symbol:</strong> <span data-i18n="sym3Text">A warning to prevent ingestion or mishandling, especially for small children.</span>
+        </li>
+        <li>
+          <img src="./icons/no-charge.png" alt="Do not recharge symbol" class="symbol-small">
+          <strong data-i18n="sym4">Do not recharge symbol:</strong> <span data-i18n="sym4Text">This battery is non‑rechargeable; attempting to recharge may cause leakage or explosion.</span>
+        </li>
+    </ul>
+
+    <h3 data-i18n="secF">(f) Impact of substances on environment and human health</h3>
+    <p data-i18n="secFText">Primary batteries contain various materials (zinc, manganese, lithium, etc.). If improperly discarded (e.g., landfilled or incinerated), the electrolyte can leak and cause soil and water contamination; heavy metals may accumulate in the environment. Swallowing a battery can cause injury; batteries should be kept away from children. Inappropriate disposal increases environmental burdens, wastes recoverable materials, and may lead to fires or injuries during waste handling. Leaking batteries can cause chemical burns; always handle with care.</p>
+    <p data-i18n="wasteEnd">This information is provided to support end‑users in responsible battery use and disposal, in line with EU waste legislation.</p>
+
+
+    <h2 data-i18n="legis">Conformity with legislation</h2>
+    <p data-i18n="legisText">The above information is in conformity with the following legislations: REGULATION (EU) 2023/1542 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 12 July 2023 on the harmonisation of the laws of the Member States relating to sustainability, safety, labeling/information of Batteries — battery was assessed and found to be in conformity with the enforceable requirements of Articles 6, 13 of the Regulation.</p>
+
+    <p><strong data-i18n="supNote">Supplier responsibility note:</strong> <span data-i18n="supNoteText">We understand that the OEM of the device which contains the battery, or battery supplied by the OEM as a replacement part in the European Economic Area (EEA), has the responsibility of preparing the DOC &amp; TDC. As a battery supplier stipulated in Article 39, we will provide the information included in this document as backup to our customers who are manufacturers.</span></p>
+
+    <p><strong data-i18n="disclaim">Disclaimer:</strong> <span data-i18n="disclaimText">The information provided above is supplied by Anxin based on current product characteristics and EU regulatory requirements. This information is subject to change in response to amendments of legal requirements or changes in product characteristics. Anxin reserves the right to modify the content at any time without prior notice.</span></p>
+
+    <h2 data-i18n="cert">Relevant Certifications</h2>
+    <ul>
+        <li>EN 60086‑4 Safety Test Report</li>
+        <li>UN38.3 Transport Safety Test Report</li>
+        <li>EU‑DoC EU Declaration of Conformity</li>
+        <li>Hazardous Substances Test Report ——RoHS 2.0</li>
+        <li>IEC 60086‑4:2025 Primary batteries‑Part 4:safety of lithium batteries</li>
+        <li data-i18n="certNote">Article 19 and 20 of Regulation (EU)2023/1542:based on the internal quality assurance and design processes which assure adequate display of the CE mark. This declaration of conformity is issued under the sole responsibility of the manufacturer.</li>
+    </ul>
+
+    <!-- 新增PDF链接，不替换原有内容 -->
+    <h2 data-i18n="attachPdf">Attached PDF Documents</h2>
+    <div class="pdf-link-list">
+        <ul>
+            <li><a href="CE Certificate.pdf" target="_blank">CE Certificate.pdf</a></li>
+            <li><a href="CE Test Report .pdf" target="_blank">CE Test Report .pdf</a></li>
+            <li><a href="CR2032 Drop Test Report.pdf" target="_blank">CR2032 Drop Test Report.pdf</a></li>
+            <li><a href="CR2032 Stacking Test.pdf" target="_blank">CR2032 Stacking Test.pdf</a></li>
+            <li><a href="CR2032 Test Summary.pdf" target="_blank">CR2032 Test Summary.pdf</a></li>
+            <li><a href="CR2032‑Hazard Classification and Identification.pdf" target="_blank">CR2032‑Hazard Classification and Identification.pdf</a></li>
+            <li><a href="CR2032‑ROHS Cert.pdf" target="_blank">CR2032‑ROHS Cert.pdf</a></li>
+            <li><a href="CR2032‑ROHS Rep.pdf" target="_blank">CR2032‑ROHS Rep.pdf</a></li>
+            <li><a href="CR2032‑SDS.pdf" target="_blank">CR2032‑SDS.pdf</a></li>
+            <li><a href="CR2032‑SGS.pdf" target="_blank">CR2032‑SGS.pdf</a></li>
+            <li><a href="CR2032‑UN38.3.pdf" target="_blank">CR2032‑UN38.3.pdf</a></li>
+            <li><a href="IEC 60086‑4_test report.pdf" target="_blank">IEC 60086‑4_test report.pdf</a></li>
+            <li><a href="IEC_EN 60086‑1 & ‑2 test report.pdf" target="_blank">IEC_EN 60086‑1 & ‑2 test report.pdf</a></li>
+        </ul>
+    </div>
+
+    <div class="footer-note">
+        <p>By: Luoyang Anxin &amp; Wuhan Lixin New Energy Technology Co., Ltd.</p>
+        <p>E‑mail: hl448925760@gmail.com</p>
+    </div>
+</div>
+
+<script>
+//多语言翻译词典，可自行修改校正专业术语
+const i18nDict = {
+    en:{
+        title:"BATTERY INFORMATIONS FOR EU REGULATION",
+        subTitle:"CR2032 Li‑MnO₂ Button Battery (non‑rechargeable)",
+        complianceLine:"Compliant with Regulation (EU) 2023/1542 - Manufacturer: Luoyang Anxin & Wuhan Lixin New Energy Technology Co., Ltd.",
+        generalInfo:"General information",
+        batName:"Battery Name:",batNameVal:"Li‑MnO₂ Button Cell (non‑rechargeable)",
+        cat:"Category:",catVal:"Portable battery",
+        chem:"Chemistry System:",model:"Model:",volt:"Nominal Voltage:",
+        shelf:"Shelf Life:",shelfVal:"One year after delivery under normal storage, 98% of initial capacity maintained",
+        origin:"Country of Origin:",originVal:"China",
+        weight:"Approx. Weight:",weightVal:"2.6‑2.8g (only for reference)",
+        brand:"Trade/Brand name:",
+        mfr:"Manufacturer",mfrName:"Manufacture Name:",addr:"Address:",zip:"Post Code:",
+        charSheet:"Battery characteristics data sheet",cap:"Capacity",appDur:"Application duration",
+        testCond1:"Capacity & MAD test condition: 15kΩ continuously to 2.0V @ 20±2℃",
+        testCond2:"Application‑Electronic key: 10mA 5s on, 55s off 24h/day to 1.8V @ 20±2℃",
+        hazSub:"Hazardous Substances Statement",
+        hazCompl:"Hazardous Substances Compliance Statement",
+        hazComplDesc:"This product complies with the heavy metal concentration limits set out in Annex I of EU Regulation (EU) 2023/1542:",
+        extAgent:"Usable extinguishing agent",extAgentVal:"Plenty of water, dry chemical powder or carbon dioxide.",
+        rawMat:"Critical raw materials",
+        marking:"Marking",warnKid:"KEEP OUT OF REACH OF CHILDREN",
+        warnKidText:"Swallowing can lead to chemical burns, perforation of soft tissue, and death. Severe burns can occur within 2 hours of ingestion. Seek medical attention immediately",
+        warnCaution:"Warning & Caution",warning:"WARNING",caution:"CAUTION",
+        w1:"Since the battery is not designed to be charged, there are risks of electrolyte leakage or causing damage to the device if the battery is charged.",
+        w2:"The battery shall be installed with its '+' and '-' polarity in correct position, otherwise may cause the battery to be charged or overdischarged.",
+        w3:"Short‑circuiting, heating, disposing of in fire and disassembling the battery are prohibited.",
+        w4:"Battery cannot be forced discharge, which leads to excess internal gas generation and may result in bulging, leakage and explosion.",
+        w5:"New and used batteries cannot be mixed at the same time; when replacing batteries, it is recommended to replace all with the same brand type.",
+        w6:"Exhausted batteries should be removed from compartment to prevent over‑discharge, which causes leakage and damage to the device.",
+        w7:"Direct soldering is not allowed, which will damage the battery.",
+        w8:"Keep the battery out of the reach of children to prevent swallowing; in case of accident should contact physician at once.",
+        w9:"The battery should not be dismantled and deformed.",
+        w10:"Do not store or carry batteries with metal objects (keys, coins, etc.) to avoid short‑circuit.",
+        w11:"Do not immerse batteries in water or expose them to high humidity.",
+        w12:"Do not attempt to modify or solder the battery directly.",
+        w13:"If battery leakage occurs, avoid contact with skin and eyes. In case of contact, flush with plenty of water and seek medical advice immediately.",
+        c1:"If a battery leaks and materials contact eyes, flush immediately with running water for at least 15 minutes. Consult an ophthalmologist at once.",
+        c2:"If battery emits an odor, fever, discoloration, deformation or any abnormal phenomena appear in the process of use/storage, remove the battery immediately from the device and dispose of the battery.",
+        c3:"Do not mix batteries of different types, brands, or significantly different capacities.",
+        c4:"Avoid exposing batteries to extreme heat (e.g., direct sunlight, radiators).",
+        wasteTitle:"Information on Prevention and Management of Waste Batteries for Primary Batteries",
+        wasteIntro:"In accordance with the requirements of the EU Battery Directive and the Waste Framework Directive, for primary (non‑rechargeable) batteries supplied within the territory of an EU Member State, producers or their authorised producer responsibility organisations shall make the following information available to end‑users and distributors:",
+        secA:"(a) Role of end‑users in waste prevention",
+        secAText:"Follow the device manufacturer’s instructions for correct battery insertion and usage. Avoid storing or using batteries in extreme temperatures or high humidity. Remove batteries from devices that will not be used for an extended period to prevent leakage or unnecessary discharge. Primary batteries are not rechargeable; do not attempt to recharge them, as this may cause leakage or rupture. When the battery is depleted, encourage users to bring it to designated collection points to enable potential material recovery or recycling.",
+        secB:"(b) Role of end‑users in separate collection (Article 64)",
+        secBText:"End‑users are obliged to separate spent batteries from other household waste. Do not discard batteries in unsorted municipal waste or litter them. Separate collection facilitates proper treatment and resource recovery (e.g., zinc, manganese, steel, lithium), aligning with EU environmental objectives.",
+        secC:"(c) Separate collection, take‑back and collection points, preparation for reuse, repurposing and treatment",
+        secCText:"Spent batteries can be returned via: collection bins at retail points; municipal recycling centres; designated battery collection points. Collected batteries will undergo sorting, pre‑treatment (including neutralisation of electrolyte), and material recycling. Reuse or repurposing is generally not applicable for primary batteries, but material recovery is maximised.",
+        secD:"(d) Safety instructions to handle waste batteries",
+        secDText:"Avoid storing waste batteries together with metal objects to prevent short‑circuiting. If a battery shows signs of leakage (e.g., white or crystalline residue), deformation, or overheating, handle it with protective gloves and store it separately in a plastic bag. Never dispose of batteries in fire, as this may cause explosion or release of hazardous fumes. Keep batteries out of reach of children. If swallowed, seek medical attention immediately.",
+        secE:"(e) Meaning of labels and symbols (Article 13)",
+        sym1:"Crossed‑out wheeled bin symbol:",sym1Text:"Indicates that the battery should not be disposed of with unsorted household waste; it must be separately collected.",
+        sym2:"CE marking:",sym2Text:"Indicates that the battery (or the device it is intended for) complies with applicable EU health, safety, and environmental protection requirements.",
+        sym3:"Keep out of reach of children symbol:",sym3Text:"A warning to prevent ingestion or mishandling, especially for small children.",
+        sym4:"Do not recharge symbol:",sym4Text:"This battery is non‑rechargeable; attempting to recharge may cause leakage or explosion.",
+        secF:"(f) Impact of substances on environment and human health",
+        secFText:"Primary batteries contain various materials (zinc, manganese, lithium, etc.). If improperly discarded (e.g., landfilled or incinerated), the electrolyte can leak and cause soil and water contamination; heavy metals may accumulate in the environment. Swallowing a battery can cause injury; batteries should be kept away from children. Inappropriate disposal increases environmental burdens, wastes recoverable materials, and may lead to fires or injuries during waste handling. Leaking batteries can cause chemical burns; always handle with care.",
+        wasteEnd:"This information is provided to support end‑users in responsible battery use and disposal, in line with EU waste legislation.",
+        legis:"Conformity with legislation",
+        legisText:"The above information is in conformity with the following legislations: REGULATION (EU) 2023/1542 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 12 July 2023 on the harmonisation of the laws of the Member States relating to sustainability, safety, labeling/information of Batteries — battery was assessed and found to be in conformity with the enforceable requirements of Articles 6, 13 of the Regulation.",
+        supNote:"Supplier responsibility note:",
+        supNoteText:"We understand that the OEM of the device which contains the battery, or battery supplied by the OEM as a replacement part in the European Economic Area (EEA), has the responsibility of preparing the DOC & TDC. As a battery supplier stipulated in Article 39, we will provide the information included in this document as backup to our customers who are manufacturers.",
+        disclaim:"Disclaimer:",
+        disclaimText:"The information provided above is supplied by Anxin based on current product characteristics and EU regulatory requirements. This information is subject to change in response to amendments of legal requirements or changes in product characteristics. Anxin reserves the right to modify the content at any time without prior notice.",
+        cert:"Relevant Certifications",
+        certNote:"Article 19 and 20 of Regulation (EU)2023/1542:based on the internal quality assurance and design processes which assure adequate display of the CE mark. This declaration of conformity is issued under the sole responsibility of the manufacturer.",
+        attachPdf:"Attached PDF Documents"
+    },
+    zh:{
+        title:"欧盟法规电池资料",
+        subTitle:"CR2032 锂二氧化锰纽扣电池（不可充电）",
+        complianceLine:"符合欧盟法规(EU)2023/1542 — 制造商：洛阳安信&武汉力信新能源科技有限公司",
+        generalInfo:"基本信息",
+        batName:"电池名称：",batNameVal:"锂‑二氧化锰纽扣电池（不可充电）",
+        cat:"类别：",catVal:"便携式电池",
+        chem:"化学体系：",model:"型号：",volt:"标称电压：",
+        shelf:"保存期限：",shelfVal:"正常储存条件下交货后1年，可保持初始容量98%",
+        origin:"原产国：",originVal:"中国",
+        weight:"近似重量：",weightVal:"2.6‑2.8g（仅供参考）",
+        brand:"贸易/品牌名称：",
+        mfr:"制造商",mfrName:"制造商名称：",addr:"地址：",zip:"邮编：",
+        charSheet:"电池参数表",cap:"容量",appDur:"设备使用时长",
+        testCond1:"容量与MAD测试条件：15kΩ持续放电至2.0V，环境20±2℃",
+        testCond2:"应用‑汽车钥匙：10mA 通电5秒，断电55秒，每日24h，截止1.8V，20±2℃",
+        hazSub:"有害物质声明",
+        hazCompl:"有害物质合规声明",
+        hazComplDesc:"本产品符合欧盟法规(EU)2023/1542附录I重金属限值要求：",
+        extAgent:"适用灭火剂",extAgentVal:"大量水、干粉或二氧化碳。",
+        rawMat:"关键原材料",
+        marking:"标识",warnKid:"请置于儿童无法接触之处",
+        warnKidText:"误食会造成化学灼伤、软组织穿孔甚至死亡；误食后2小时内即可发生严重灼伤，请立即就医。",
+        warnCaution:"警告与注意事项",warning:"警告",caution:"注意",
+        w1:"本电池不可充电，充电会造成电解液泄露或损坏设备。",
+        w2:"电池必须按照正负极正确安装，否则会造成电池被充电或者过放电。",
+        w3:"禁止短路、加热、投入火中以及拆解电池。",
+        w4:"禁止强制放电，会产生大量内部气体，造成鼓包、漏液甚至爆炸。",
+        w5:"新旧电池不可混用；更换电池建议全部使用同一品牌同一型号。",
+        w6:"电量耗尽电池应从设备取出，防止过放电漏液损坏设备。",
+        w7:"禁止直接焊接电池，会损坏电池。",
+        w8:"电池远离儿童防止误食；发生意外请立刻就医。",
+        w9:"请勿拆解或者挤压变形电池。",
+        w10:"不要和钥匙、硬币等金属物件一同存放或携带，避免短路。",
+        w11:"不要浸入水中或者放置高湿环境。",
+        w12:"禁止改装或者直接焊接电池。",
+        w13:"发生漏液避免接触皮肤眼睛；一旦接触，大量清水冲洗并就医。",
+        c1:"漏液接触眼睛，立刻流动清水冲洗至少15分钟，马上就医眼科。",
+        c2:"电池出现异味、发热、变色、变形等异常，请立刻从设备取出并妥善处置。",
+        c3:"不同型号、品牌、容量差距大的电池禁止混用。",
+        c4:"避免置于高温环境（阳光直晒、暖气旁）。",
+        wasteTitle:"一次电池废旧电池预防及处理说明",
+        wasteIntro:"根据欧盟电池指令以及废弃物框架指令，销往欧盟成员国的一次（不可充电）电池，生产商或其授权的生产者责任组织需要向终端用户和经销商提供以下信息：",
+        secA:"(a)终端用户在废弃物预防方面职责",
+        secAText:"按照设备厂家说明正确安装使用电池。避免极端温度高湿环境存放使用。长期不用设备请取出电池，防止漏液和自放电。一次电池不可充电，尝试充电会漏液破裂。电池用尽后，请送至指定回收点，实现材料回收。",
+        secB:"(b)终端用户分类收集义务（第64条）",
+        secBText:"用户必须将废旧电池和生活垃圾分开，禁止混入普通生活垃圾随意丢弃。分类收集有利于妥善处理回收锌锰钢锂等材料，符合欧盟环保目标。",
+        secC:"(c)分类收集、回收退回点、再使用再利用以及处理",
+        secCText:"废旧电池可以交还：零售回收箱、市政回收中心、指定电池回收点。回收电池经过分拣、预处理（电解液中和）以及材料回收。一次电池一般不适合重复再使用，但最大化回收原材料。",
+        secD:"(d)废旧电池处理安全提示",
+        secDText:"废旧电池不要和金属物品放一起防止短路。如果电池出现漏液白色结晶、变形、发热，请佩戴手套放入塑料袋单独存放。严禁投入火中，会爆炸释放有毒烟气。远离儿童，误食立刻就医。",
+        secE:"(e)标签符号含义（第13条）",
+        sym1:"打叉轮式垃圾桶符号：",sym1Text:"电池不可以随生活垃圾丢弃，必须分类收集。",
+        sym2:"CE标识：",sym2Text:"表明电池（或配套设备）符合欧盟适用健康安全环保法规。",
+        sym3:"远离儿童符号：",sym3Text:"警示防止小电池被误食、不当操作。",
+        sym4:"禁止充电符号：",sym4Text:"本电池不可充电，充电会漏液爆炸。",
+        secF:"(f)物质对环境和人体健康的影响",
+        secFText:"一次电池含有锌锰锂等材料。不当填埋焚烧，电解液泄露污染水土；重金属会环境累积。误食电池造成人身伤害，请远离孩童。随意丢弃加重环境负担，浪费可回收资源，处理时可能起火伤人。漏液会化学灼伤，请小心操作。",
+        wasteEnd:"本信息帮助终端用户负责任使用处置电池，符合欧盟废弃物法规。",
+        legis:"法规符合性",
+        legisText:"本文件信息符合欧洲议会理事会2023‑07‑12发布的(EU)2023/1542电池法规，关于成员国电池可持续、安全、标签信息统一法律；电池经评估满足第6、13条强制要求。",
+        supNote:"供应商责任说明：",
+        supNoteText:"在欧洲经济区，装配该电池设备的OEM，或者OEM作为替换件销售本电池，由OEM负责准备DOC与TDC文件。作为第39条定义的电池供应商，我方将本文件信息作为资料提供给我方客户（设备制造商）。",
+        disclaim:"免责声明：",
+        disclaimText:"本文信息由安新公司基于当前产品特性以及欧盟法规编写；法规更新或产品变更，内容会随之调整；安新保留不经预先通知修改文档的权利。",
+        cert:"相关认证",
+        certNote:"欧盟电池法规(EU)2023/1542第19、20条：依靠内部质量与设计流程保障CE标识正确展示；符合性声明由制造商独自承担责任。",
+        attachPdf:"附件PDF文档"
+    },
+    de:{
+        title:"BATTERIEINFORMATIONEN FÜR DIE EU‑VERORDNUNG",
+        subTitle:"CR2032 Li‑MnO₂ Knopfzelle (nicht wiederaufladbar)",
+        complianceLine:"Konform mit Verordnung (EU) 2023/1542‑Hersteller: Luoyang Anxin & Wuhan Lixin New Energy Technology Co., Ltd.",
+        generalInfo:"Allgemeine Informationen",
+        batName:"Batteriename:",batNameVal:"Li‑MnO₂‑Knopfzelle (nicht wiederaufladbar)",
+        cat:"Kategorie:",catVal:"Tragbare Batterie",
+        chem:"Chemisches System:",model:"Modell:",volt:"Nennspannung:",
+        shelf:"Haltbarkeit:",shelfVal:"Ein Jahr nach Lieferung bei normaler Lagerung, 98 % der Anfangskapazität bleiben erhalten",
+        origin:"Herkunftsland:",originVal:"China",
+        weight:"Gewicht ca.:",weightVal:"2,6‑2,8g (nur Referenzwert)",
+        brand:"Handels‑/Markenname:",
+        mfr:"Hersteller",mfrName:"Herstellername:",addr:"Adresse:",zip:"PLZ:",
+        charSheet:"Batteriedatenblatt",cap:"Kapazität",appDur:"Betriebsdauer Gerät",
+        testCond1:"Kapazitäts‑ & MAD‑Prüfbedingung: 15kΩ dauerhaft bis 2,0 V bei 20±2 °C",
+        testCond2:"Anwendung‑Fahrzeugschlüssel:10 mA 5s ein,55s aus 24h/Tag bis 1,8 V bei 20±2 °C",
+        hazSub:"Erklärung zu gefährlichen Stoffen",
+        hazCompl:"Konformitätserklärung gefährliche Stoffe",
+        hazComplDesc:"Dieses Produkt erfüllt die Grenzwerte für Schwermetalle nach Anhang I der Verordnung (EU)2023/1542:",
+        extAgent:"Geeignete Löschmittel",extAgentVal:"Viel Wasser, Trockenpulver oder Kohlendioxid.",
+        rawMat:"Kritische Rohstoffe",
+        marking:"Kennzeichnungen",warnKid:"VON KINDERN FERNHALTEN",
+        warnKidText:"Verschlucken kann Verätzungen, Weichteilperforation und Tod verursachen. Schwere Verbrennungen können innerhalb von 2 Stunden nach Einnahme auftreten. Sofort ärztliche Hilfe suchen.",
+        warnCaution:"Warnhinweise und Vorsichtsmaßnahmen",warning:"WARNUNG",caution:"VORSICHT",
+        w1:"Die Batterie ist nicht zum Laden ausgelegt. Laden kann Elektrolytaustritt oder Geräteschäden verursachen.",
+        w2:"Batterie mit korrekter Polarität (+/‑) einbauen, sonst kann Aufladen oder Tiefentladung eintreten.",
+        w3:"Kurzschließen, Erhitzen, Verbrennen und Zerlegen verboten.",
+        w4:"Keine Zwangsentladung: erzeugt Gas, kann Aufblähen, Auslaufen oder Explosion verursachen.",
+        w5:"Alte und neue Batterien nicht mischen. Beim Austausch alle durch gleiche Marke/Typ ersetzen.",
+        w6:"Erschöpfte Batterien herausnehmen, um Tiefentladung, Auslaufen und Geräteschäden zu vermeiden.",
+        w7:"Direktes Löten verboten, zerstört Batterie.",
+        w8:"Von Kindern fernhalten vor Verschlucken; bei Unfall sofort Arzt rufen.",
+        w9:"Batterie nicht zerlegen oder verformen.",
+        w10:"Nicht mit Metallgegenständen (Schlüssel, Münzen) zusammen lagern/tragen‑Kurzschlussgefahr.",
+        w11:"Nicht in Wasser tauchen oder hoher Feuchtigkeit aussetzen.",
+        w12:"Nicht modifizieren oder direkt löten.",
+        w13:"Bei Auslauf Haut‑/Augenkontakt vermeiden. Bei Berührung mit viel Wasser spülen, Arzt konsultieren.",
+        c1:"Bei Augenkontakt mit ausgetretener Flüssigkeit mind.15 Minuten mit fließendem Wasser spülen, Augenarzt aufsuchen.",
+        c2:"Bei Geruch, Erwärmung, Verfärbung, Verformung oder anderen Anomalien sofort aus Gerät entfernen und entsorgen.",
+        c3:"Keine Batterien unterschiedlicher Typen, Marken oder stark abweichender Kapazitäten mischen.",
+        c4:"Vor großer Hitze schützen (Sonneneinstrahlung, Heizkörper).",
+        wasteTitle:"Informationen zur Vermeidung und Entsorgung von Primärbatterien",
+        wasteIntro:"Gemäß EU‑Batterierichtlinie und Abfallrahmenrichtlinie müssen Hersteller für Primärbatterien im EU‑Gebiet Endnutzern und Händlern folgende Informationen bereitstellen:",
+        secA:"(a) Rolle des Endnutzers bei Abfallvermeidung",
+        secAText:"Gerätehersteller‑Anweisungen für Einbau und Nutzung beachten. Extreme Temperaturen und hohe Feuchtigkeit vermeiden. Bei längerer Nichtbenutzung Batterien herausnehmen. Primärbatterien nicht aufladen. Leere Batterien an Sammelstellen abgeben zur Rohstoffrückgewinnung.",
+        secB:"(b) Rolle des Endnutzers bei getrennter Sammlung (Art.64)",
+        secBText:"Verbraucher müssen Altbatterien vom Hausmüll trennen. Nicht im Restmüll entsorgen. Getrennte Sammlung ermöglicht Aufbereitung und Rohstoffrückgewinnung (Zink, Mangan, Stahl, Lithium).",
+        secC:"(c) Getrennte Sammlung, Rücknahme, Sammelstellen, Wiederverwendung und Behandlung",
+        secCText:"Rückgabe: Sammelboxen im Handel, kommunale Recyclinghöfe, Batteriesammelstellen. Sortierung, Vorbehandlung (Elektrolyt‑Neutralisation), Werkstoffrecycling. Primärbatterien normalerweise nicht wiederverwendbar, maximale Rohstoffgewinnung.",
+        secD:"(d) Sicherheitshinweise für Altbatterien",
+        secDText:"Altbatterien nicht mit Metallteilen zusammen lagern (Kurzschluss). Bei Auslaufen, Verformung oder Erwärmung mit Schutzhandschuhen in Plastiktüte separat aufbewahren. Niemals verbrennen‑Explosions‑ und Giftgasgefahr. Von Kindern fernhalten, bei Verschlucken sofort Arzt rufen.",
+        secE:"(e) Bedeutung von Symbolen (Art.13)",
+        sym1:"Durchgestrichene Mülltonne‑Symbol:",sym1Text:"Batterie darf nicht mit Hausmüll entsorgt werden; muss getrennt gesammelt werden.",
+        sym2:"CE‑Kennzeichnung:",sym2Text:"Bestätigt Einhaltung geltender EU‑Gesundheits‑, Sicherheits‑ und Umweltschutzvorschriften.",
+        sym3:"Symbol ‚Von Kindern fernhalten‘:",sym3Text:"Warnung vor Verschlucken und falscher Handhabung besonders bei kleinen Batterien.",
+        sym4:"Symbol ‚Nicht aufladen‘:",sym4Text:"Diese Batterie ist nicht wiederaufladbar; Ladeversuche können Auslaufen oder Explosion verursachen.",
+        secF:"(f) Auswirkung der Stoffe auf Umwelt und menschliche Gesundheit",
+        secFText:"Primärbatterien enthalten Zink, Mangan, Lithium u.a. Falsche Entsorgung (Deponie, Verbrennung) kann Boden‑ und Gewässerkontamination verursachen. Verschlucken führt zu Verletzungen‑von Kindern fernhalten. Falsche Entsorgung belastet Umwelt, verschwendet Rohstoffe und kann Brände oder Verletzungen verursachen. Ausgelaufene Flüssigkeit kann Verätzungen verursachen‑vorsichtig handhaben.",
+        wasteEnd:"Diese Informationen unterstützen verantwortungsvolle Nutzung und Entsorgung gemäß EU‑Abfallvorschriften.",
+        legis:"Konformität mit Rechtsvorschriften",
+        legisText:"Vorstehende Informationen entsprechen Verordnung (EU)2023/1542 vom 12.Juli 2023. Die Batterie erfüllt die verbindlichen Anforderungen von Artikel 6 und 13 der Verordnung.",
+        supNote:"Hinweis zur Lieferantenverantwortung:",
+        supNoteText:"Im Europäischen Wirtschaftsraum (EWR) ist der Geräte‑OEM für Erstellung von DOC und TDC verantwortlich. Als Batterielieferant nach Art.39 stellen wir diese Informationen unseren Kunden als Unterstützung zur Verfügung.",
+        disclaim:"Haftungsausschluss:",
+        disclaimText:"Die Angaben basieren auf aktuellem Produktstand und EU‑Vorgaben. Änderungen durch Gesetzes‑ oder Produktänderungen möglich. Anxin behält sich Änderungen ohne vorherige Mitteilung vor.",
+        cert:"Zugehörige Zertifikate",
+        certNote:"Artikel 19 und 20 Verordnung (EU)2023/1542: Interne Qualität‑ und Konstruktionsprozesse sichern korrekte CE‑Kennzeichnung. Diese Konformitätserklärung liegt in alleiniger Verantwortung des Herstellers.",
+        attachPdf:"Angehängte PDF‑Dokumente"
+    },
+    es:{
+        title:"INFORMACIÓN DE BATERÍA PARA REGLAMENTO UE",
+        subTitle:"Pila de botón Li‑MnO₂ CR2032 (no recargable)",
+        complianceLine:"Cumplimiento Reglamento (UE) 2023/1542‑Fabricante: Luoyang Anxin & Wuhan Lixin New Energy Technology Co., Ltd.",
+        generalInfo:"Información general",
+        batName:"Nombre batería:",batNameVal:"Pila de botón Li‑MnO₂ (no recargable)",
+        cat:"Categoría:",catVal:"Batería portátil",
+        chem:"Sistema químico:",model:"Modelo:",volt:"Tensión nominal:",
+        shelf:"Vida útil:",shelfVal:"Un año después de entrega en almacenamiento normal, mantiene el 98 % de capacidad inicial",
+        origin:"País de origen:",originVal:"China",
+        weight:"Peso aprox.:",weightVal:"2,6‑2,8g (solo referencia)",
+        brand:"Nombre comercial/marca:",
+        mfr:"Fabricante",mfrName:"Nombre fabricante:",addr:"Dirección:",zip:"Código postal:",
+        charSheet:"Hoja de características batería",cap:"Capacidad",appDur:"Duración aplicación",
+        testCond1:"Condición ensayo capacidad & MAD: 15kΩ continua hasta 2,0V @ 20±2℃",
+        testCond2:"Aplicación‑llave electrónica:10mA 5s encendido,55s apagado 24h/día hasta 1,8V @ 20±2℃",
+        hazSub:"Declaración sustancias peligrosas",
+        hazCompl:"Declaración cumplimiento sustancias peligrosas",
+        hazComplDesc:"Este producto cumple límites concentración metales pesados Anexo I Reglamento (UE)2023/1542:",
+        extAgent:"Agentes extintores válidos",extAgentVal:"Agua abundante, polvo químico seco o dióxido de carbono.",
+        rawMat:"Materias primas críticas",
+        marking:"Marcado",warnKid:"MANTENER FUERA DEL ALCANCE DE LOS NIÑOS",
+        warnKidText:"Su ingestión puede provocar quemaduras químicas, perforación tejidos blandos y muerte. Pueden aparecer quemaduras graves en 2 horas tras ingerir. Busque asistencia médica inmediatamente.",
+        warnCaution:"Advertencias y precauciones",warning:"ADVERTENCIA",caution:"PRECAUCIÓN",
+        w1:"Esta batería no está diseñada para cargarse; cargarla causa fuga electrolito o daño equipo.",
+        w2:"Instalar respetando polaridad + y ‑; si no, puede cargarse o sobredescargarse la pila.",
+        w3:"Prohibido cortocircuitar, calentar, tirar al fuego o desmontar.",
+        w4:"No forzar descarga: genera gas interno, hinchazón, fugas o explosión.",
+        w5:"No mezclar pilas nuevas y usadas; al reemplazar, usar todas de misma marca y tipo.",
+        w6:"Retirar pilas agotadas del compartimento para evitar sobredescarga, fugas y daños al aparato.",
+        w7:"Prohibido soldar directamente, daña la batería.",
+        w8:"Mantener fuera alcance niños para evitar ingestión; si ocurre accidente acuda médico inmediatamente.",
+        w9:"No desmontar ni deformar la batería.",
+        w10:"No guardar ni transportar junto objetos metálicos (llaves, monedas) para evitar cortocircuito.",
+        w11:"No sumergir en agua ni exponer a humedad elevada.",
+        w12:"No modificar ni soldar directamente.",
+        w13:"Si hay fuga evitar contacto piel y ojos. Si ocurre contacto lavar con abundante agua y consultar médico.",
+        c1:"Si material fugado entra en ojos, lavar con agua corriente mínimo 15 minutos y consultar oftalmólogo urgente.",
+        c2:"Si aparece olor, calor, cambio color, deformación o cualquier anomalía en uso/almacenamiento retirar inmediatamente del equipo y desecharla correctamente.",
+        c3:"No mezclar pilas de distinto tipo, marca o capacidades muy diferentes.",
+        c4:"Evitar exposición calor extremo (sol directo, radiadores).",
+        wasteTitle:"Información prevención y gestión residuos de pilas primarias",
+        wasteIntro:"Conforme Directiva baterías UE y Directiva marco residuos: para pilas primarias (no recargables) comercializadas en estados miembros UE, fabricantes o organizaciones de responsabilidad del productor deben facilitar esta información a usuarios finales y distribuidores:",
+        secA:"(a) Papel usuario final en prevención de residuos",
+        secAText:"Seguir instrucciones fabricante equipo para instalación y uso. Evitar temperaturas extremas y humedad alta. Retirar pilas si equipo no se usará mucho tiempo. Pilas primarias no recargables, intentar cargarlas produce fugas o rotura. Cuando se agoten, depositar en puntos de recogida autorizados para recuperación materiales.",
+        secB:"(b) Papel usuario final en recogida separada (Art.64)",
+        secBText:"Los usuarios deben separar pilas gastadas de residuos domésticos. No tirar en basura municipal mezclada. La recogida separada permite tratamiento adecuado y recuperación materiales (zinc, manganeso, acero, litio) conforme objetivos medioambientales UE.",
+        secC:"(c) Recogida separada, devolución, puntos de recogida, preparación reutilización, reutilización y tratamiento",
+        secCText:"Las pilas gastadas se devuelven en contenedores tiendas, centros reciclaje municipales, puntos especializados. Se clasifican, pretratan (neutralización electrolito) y reciclan materiales. Generalmente no es posible reutilizar pilas primarias, pero se maximiza recuperación materia prima.",
+        secD:"(d) Instrucciones seguridad manejo pilas residuales",
+        secDText:"No guardar pilas usadas junto objetos metálicos para evitar cortocircuito. Si hay fugas (residuos cristalinos blancos), deformación o calentamiento manipular con guantes protección y guardar en bolsa plástica separada. Nunca tirar al fuego‑riesgo explosión y humos peligrosos. Mantener lejos de niños, si se ingiere acudir médico urgente.",
+        secE:"(e) Significado etiquetas y símbolos (Art.13)",
+        sym1:"Símbolo contenedor ruedas tachado:",sym1Text:"La batería no debe desecharse con basura doméstica mezclada; requiere recogida separada.",
+        sym2:"Marcado CE:",sym2Text:"Indica cumplimiento requisitos sanitarios, seguridad y protección medio ambiente aplicables UE.",
+        sym3:"Símbolo mantener fuera alcance niños:",sym3Text:"Aviso para prevenir ingestión o manejo incorrecto especialmente pilas pequeñas.",
+        sym4:"Símbolo no recargar:",sym4Text:"Esta pila no es recargable; intentar cargarla puede causar fugas o explosión.",
+        secF:"(f) Impacto sustancias sobre medio ambiente y salud humana",
+        secFText:"Pilas primarias contienen zinc, manganeso, litio etc. Si se desechan mal (vertedero, incineración) el electrolito se filtra contaminando suelo y agua; metales pesados se acumulan medio ambiente. Ingerir una pila causa lesiones, mantener lejos niños. Gestión incorrecta aumenta carga ambiental, desperdicia materiales recuperables y puede generar incendios o lesiones. Las fugas producen quemaduras químicas, manipular con cuidado.",
+        wasteEnd:"Esta información ayuda al usuario final a usar y desechar pilas responsablemente conforme legislación residuos UE.",
+        legis:"Cumplimiento normativa",
+        legisText:"La información cumple Reglamento (UE)2023/1542 de 12 julio 2023. La batería cumple requisitos exigibles artículos 6 y 13 del reglamento.",
+        supNote:"Nota responsabilidad proveedor:",
+        supNoteText:"En Espacio Económico Europeo, el OEM del equipo que incorpora la pila es responsable elaborar DOC y TDC. Como proveedor batería artículo 39, facilitamos esta documentación como apoyo a nuestros clientes fabricantes.",
+        disclaim:"Exención responsabilidad:",
+        disclaimText:"Información facilitada por Anxin según características producto actuales y normativa UE. Puede modificarse por cambios legislativos o producto. Anxin se reserva derecho modificar contenido sin aviso previo.",
+        cert:"Certificados relacionados",
+        certNote:"Artículos 19 y 20 Reglamento (UE)2023/1542: procesos internos calidad y diseño garantizan correcta visualización marca CE. Esta declaración conformidad es responsabilidad exclusiva del fabricante.",
+        attachPdf:"Documentos PDF adjuntos"
+    },
+        fr:{
+        h1:"INFORMATIONS SUR LA BATTERIE SELON LE RÈGLEMENT UE",
+        sub1:"Pile bouton CR2032 Li-MnO₂ (non rechargeable)",
+        sub2:"Conforme au règlement (UE) 2023/1542 — Fabricant : Luoyang Anxin & Wuhan Lixin New Energy Technology Co., Ltd.",
+        gen_h:"Informations générales",
+        gen1_l:"Nom de la batterie :",gen1_v:"Pile bouton Li-MnO₂ (non rechargeable)",
+        gen2_l:"Catégorie :",gen2_v:"Batterie portable",
+        gen3_l:"Système chimique :",gen3_v:"Li-MnO₂",
+        gen4_l:"Modèle :",gen4_v:"CR2032",
+        gen5_l:"Tension nominale :",gen5_v:"3,0 V",
+        gen6_l:"Durée de conservation :",gen6_v:"Un an après livraison en conditions normales de stockage, 98 % de la capacité initiale conservée",
+        gen7_l:"Pays d'origine :",gen7_v:"Chine",
+        gen8_l:"Poids approx. :",gen8_v:"2,6–2,8 g (à titre indicatif)",
+        gen9_l:"Nom commercial / marque :",gen9_v:"ETEnergy / sans marque / marques OEM",
+        mfr_h:"Fabricant",
+        mfr1_l:"Nom du fabricant :",mfr1_v:"Luoyang Anxin New Energy Technology Co., Ltd. ET Wuhan Lixin New Energy Technology Co., Ltd.",
+        mfr2_l:"Adresse :",mfr2_v:"Anxin Industrial Park, village de Dongdajiao, bourg de Dianzhuang, district de Luolong, ville de Luoyang, province du Henan, R.P. Chine ET Wuhan Huangpi Qianchuan Industrial Park",
+        mfr3_l:"Code postal :",mfr3_v:"471942",
+        mfr4_l:"E-mail :",mfr4_v:"hl448925760@gmail.com",
+        char_h:"Fiche technique des caractéristiques de la batterie",
+        th1:"Capacité",th2:"MAD",th3:"Durée d'application",
+        cell1a:"210 mAh / 0,63 Wh",cell1b:"1050 heures",cell1c:"70 heures",
+        cell2a:"240 mAh / 0,72 Wh",cell2b:"1200 heures",cell2c:"80 heures",
+        n1:"Conditions d'essai capacité & MAD : 15 kΩ en continu jusqu'à 2,0 V à 20 ± 2 ℃",
+        n2:"Application — clé électronique : 10 mA 5 s marche, 55 s arrêt, 24 h/jour jusqu'à 1,8 V à 20 ± 2 ℃",
+        haz_h:"Déclaration relative aux substances dangereuses",
+        haz_sub:"Déclaration de conformité sur les substances dangereuses",
+        haz_intro:"Ce produit respecte les limites de concentration en métaux lourds fixées à l'annexe I du règlement (UE) 2023/1542 :",
+        haz_hg:"Mercure (Hg)",haz_cd:"Cadmium (Cd)",haz_lead:"Plomb (Pb)",
+        ext_l:"Agents extincteurs utilisables",ext_v:"Eau en abondance, poudre chimique sèche ou dioxyde de carbone",
+        crm_l:"Matières premières critiques",crm_v:"Lithium, manganèse, graphite",
+        mark_h:"Marquage",
+        keep_strong:"TENIR HORS DE PORTÉE DES ENFANTS",
+        keep_text:"L'ingestion peut provoquer des brûlures chimiques, une perforation des tissus mous et la mort. Des brûlures graves peuvent survenir dans les 2 heures suivant l'ingestion. Consulter immédiatement un médecin",
+        warn_h:"Avertissements et précautions",warn_t:"AVERTISSEMENT",cau_t:"ATTENTION",
+        w1:"La batterie n'étant pas conçue pour être rechargée, la recharge présente un risque de fuite d'électrolyte ou d'endommagement de l'appareil.",
+        w2:"La batterie doit être installée en respectant la polarité «+» et «−», sinon elle risque d'être rechargée ou surdéchargée.",
+        w3:"Il est interdit de court-circuiter, chauffer, jeter au feu ou démonter la batterie.",
+        w4:"La décharge forcée est interdite : la production excessive de gaz interne peut entraîner gonflement, fuite et explosion.",
+        w5:"Ne pas mélanger piles neuves et usagées ; lors du remplacement, remplacer toutes les piles par des piles de même marque et de même type.",
+        w6:"Les piles épuisées doivent être retirées du compartiment pour éviter une surdécharge, source de fuite et d'endommagement de l'appareil.",
+        w7:"La soudure directe est interdite, elle endommage la batterie.",
+        w8:"Tenir la batterie hors de portée des enfants pour éviter l'ingestion ; en cas d'accident, consulter immédiatement un médecin.",
+        w9:"La batterie ne doit pas être démontée ni déformée.",
+        w10:"Ne pas stocker ni transporter les piles avec des objets métalliques (clés, pièces, etc.) afin d'éviter tout court-circuit.",
+        w11:"Ne pas immerger les piles dans l'eau ni les exposer à une humidité élevée.",
+        w12:"Ne pas modifier la batterie ni la souder directement.",
+        w13:"En cas de fuite, éviter le contact avec la peau et les yeux. En cas de contact, rincer abondamment à l'eau et consulter immédiatement un médecin.",
+        c1:"Si l'électrolyte entre en contact avec les yeux, rincer immédiatement à l'eau courante pendant au moins 15 minutes et consulter immédiatement un ophtalmologue.",
+        c2:"Si la batterie dégage une odeur, chauffe, se décolore, se déforme ou présente toute anomalie pendant l'utilisation ou le stockage, la retirer immédiatement de l'appareil et la mettre au rebut.",
+        c3:"Ne pas mélanger des piles de types, de marques ou de capacités très différentes.",
+        c4:"Éviter toute exposition à une chaleur extrême (soleil direct, radiateurs).",
+        waste_h:"Informations sur la prévention et la gestion des piles usagées (piles primaires)",
+        waste_intro:"Conformément aux exigences du règlement de l'UE sur les batteries et de la directive-cadre sur les déchets, pour les piles primaires (non rechargeables) mises sur le marché sur le territoire d'un État membre, les producteurs ou leurs organisations autorisées de responsabilité du producteur mettent à disposition des utilisateurs finaux et des distributeurs les informations suivantes :",
+        wa_h:"(a) Rôle des utilisateurs finaux dans la prévention des déchets",
+        wa_p:"Suivre les instructions du fabricant de l'appareil pour une insertion et une utilisation correctes de la batterie. Éviter de stocker ou d'utiliser les piles à des températures extrêmes ou en forte humidité. Retirer les piles des appareils qui ne seront pas utilisés pendant une longue période afin d'éviter fuites ou décharges inutiles. Les piles primaires ne sont pas rechargeables : ne pas tenter de les recharger, sous peine de fuite ou de rupture. Lorsque la pile est épuisée, la rapporter aux points de collecte désignés afin de permettre la valorisation des matériaux ou le recyclage.",
+        wb_h:"(b) Rôle des utilisateurs finaux dans la collecte séparée (article 64)",
+        wb_p:"Les utilisateurs finaux sont tenus de séparer les piles usagées des autres déchets ménagers. Ne pas jeter les piles dans les déchets municipaux non triés ni les abandonner. La collecte séparée permet un traitement adéquat et la valorisation des ressources (par ex. zinc, manganèse, acier, lithium), conformément aux objectifs environnementaux de l'UE.",
+        wc_h:"(c) Collecte séparée, reprise et points de collecte, préparation en vue du réemploi, réaffectation et traitement",
+        wc_p:"Les piles usagées peuvent être rapportées via des bacs de collecte en magasin, les déchetteries municipales et les points de collecte désignés. Les piles collectées sont triées, prétraitées (y compris neutralisation de l'électrolyte) et recyclées en matière. Le réemploi ou la réaffectation ne s'appliquent généralement pas aux piles primaires, mais la valorisation des matériaux est maximisée.",
+        wd_h:"(d) Consignes de sécurité pour la manipulation des piles usagées",
+        wd_p:"Ne pas stocker les piles usagées avec des objets métalliques pour éviter les courts-circuits. Si une pile présente des signes de fuite (résidus blancs ou cristallins), une déformation ou une surchauffe, la manipuler avec des gants de protection et la conserver séparément dans un sac plastique. Ne jamais jeter les piles au feu, sous risque d'explosion ou d'émission de fumées dangereuses. Tenir les piles hors de portée des enfants. En cas d'ingestion, consulter immédiatement un médecin.",
+        we_h:"(e) Signification des étiquettes et symboles (article 13)",
+        we1_b:"Symbole de la poubelle barrée :",we1_p:"indique que la batterie ne doit pas être jetée avec les déchets ménagers non triés ; elle doit être collectée séparément.",
+        we2_b:"Marquage CE :",we2_p:"indique que la batterie (ou l'appareil auquel elle est destinée) est conforme aux exigences applicables de l'UE en matière de santé, de sécurité et de protection de l'environnement.",
+        we3_b:"Symbole « tenir hors de portée des enfants » :",we3_p:"avertissement visant à prévenir l'ingestion ou une mauvaise manipulation, en particulier par les jeunes enfants.",
+        we4_b:"Symbole « ne pas recharger » :",we4_p:"cette batterie n'est pas rechargeable ; toute tentative de recharge peut provoquer une fuite ou une explosion.",
+        wf_h:"(f) Impact des substances sur l'environnement et la santé humaine",
+        wf_p:"Les piles primaires contiennent divers matériaux (zinc, manganèse, lithium, etc.). En cas d'élimination inappropriée (mise en décharge ou incinération), l'électrolyte peut s'écouler et contaminer le sol et l'eau ; des métaux lourds peuvent s'accumuler dans l'environnement. L'ingestion d'une pile peut causer des blessures ; les piles doivent être tenues à l'écart des enfants. Une élimination inadaptée accroît la charge environnementale, gaspille des matières valorisables et peut provoquer des incendies ou des blessures lors du traitement des déchets. Les piles qui fuient peuvent causer des brûlures chimiques ; manipuler avec précaution.",
+        wf_p2:"Ces informations visent à aider les utilisateurs finaux à utiliser et éliminer les piles de manière responsable, conformément à la législation de l'UE sur les déchets.",
+        conf_h:"Conformité à la législation",
+        conf_p1:"Les informations ci-dessus sont conformes au RÈGLEMENT (UE) 2023/1542 DU PARLEMENT EUROPÉEN ET DU CONSEIL du 12 juillet 2023 relatif à l'harmonisation des législations des États membres concernant la durabilité, la sécurité et l'étiquetage/les informations des batteries — la batterie a été évaluée et jugée conforme aux exigences contraignantes des articles 6 et 13 du règlement.",
+        conf_p2:"Note sur la responsabilité du fournisseur : le fabricant de l'appareil contenant la batterie, ou fournissant la batterie comme pièce de rechange dans l'Espace économique européen (EEE), est responsable de l'établissement de la DoC et de la documentation technique. En tant que fournisseur de batteries au sens de l'article 39, nous fournissons les informations contenues dans ce document à titre de support à nos clients fabricants.",
+        conf_p3:"Avis de non-responsabilité : les informations ci-dessus sont fournies par Anxin sur la base des caractéristiques actuelles du produit et des exigences réglementaires de l'UE. Elles sont susceptibles d'être modifiées en fonction des évolutions législatives ou des caractéristiques du produit. Anxin se réserve le droit de modifier le contenu à tout moment et sans préavis.",
+        cert_h:"Certifications pertinentes",
+        cert1:"Rapport d'essai de sécurité EN 60086-4",
+        cert2:"Rapport d'essai de sécurité transport UN38.3",
+        cert3:"EU-DoC — Déclaration UE de conformité",
+        cert4:"Rapport d'essai substances dangereuses — RoHS 2.0",
+        cert5:"IEC 60086-4:2025 — Piles primaires, partie 4 : sécurité des piles au lithium",
+        cert6:"Articles 19 et 20 du règlement (UE) 2023/1542 — fondés sur les processus internes d'assurance qualité et de conception garantissant une présentation adéquate du marquage CE ; la présente déclaration est délivrée sous la seule responsabilité du fabricant.",
+        docs_h:"Documents PDF joints",
+        foot1:"Par : Luoyang Anxin & Wuhan Lixin New Energy Technology Co., Ltd.",
+        foot2:"E-mail : hl448925760@gmail.com"
+    }
+};
+
+//切换语言逻辑
+const langSelect = document.getElementById("langSelect");
+const i18nElements = document.querySelectorAll("[data-i18n]");
+
+function setLanguage(lang){
+    langSelect.value = lang;
+    i18nElements.forEach(el=>{
+        const key = el.getAttribute("data-i18n");
+        if(i18nDict[lang] && i18nDict[lang][key]){
+            el.innerText = i18nDict[lang][key];
+        }
+    });
+    document.documentElement.lang = lang;
+    try{ localStorage.setItem("cr2032-lang", lang); }catch(e){}
+}
+
+//下拉框切换
+langSelect.addEventListener("change", function(){
+    setLanguage(this.value);
+});
+
+//初始化：读取上次选择，没有则默认英文
+(function(){
+    let saved = null;
+    try{ saved = localStorage.getItem("cr2032-lang"); }catch(e){}
+    setLanguage(saved || "en");
+})();
+
+langButtons.forEach(btn=>{
+    btn.addEventListener("click",()=>{
+        setLanguage(btn.dataset.lang);
+    });
+});
+
+//页面初始化默认英文
+setLanguage("en");
+</script>
+</body>
+</html>
