@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CR2032 锂锰纽扣电池｜欧盟电池法规信息</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f7f9fb;
+            color: #222;
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+        /* 语言切换按钮 */
+       .lang-bar{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    margin-bottom:20px;
+}
+.lang-select{
+    font:inherit;
+    font-size:14px;
+    padding:7px 36px 7px 12px;
+    border:1px solid #2b6cb0;
+    border-radius:6px;
+    background-color:#fff;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><path d='M0 0l5 5 5-5' fill='none' stroke='%232b6cb0' stroke-width='1.6'/></svg>");
+    background-repeat:no-repeat;
+    background-position:right 12px center;
+    color:#2b6cb0;
+    cursor:pointer;
+    appearance:none;
+    -webkit-appearance:none;
+    box-shadow:0 1px 2px rgba(0,0,0,.05);
+}
+.lang-select:focus{
+    outline:2px solid #90cdf4;
+    outline-offset:1px;
+}
+
+        h1 {
+            font-size: 22px;
+            color: #1a365d;
+            margin-bottom: 8px;
+        }
+        h2 {
+            font-size: 18px;
+            margin: 28px 0 12px;
+            color: #2d3748;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 6px;
+        }
+        h3 {
+            font-size: 16px;
+            margin: 20px 0 10px;
+            color: #2d3748;
+        }
+        p {
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 22px;
+            margin-bottom: 14px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0 20px;
+        }
+        table th, table td {
+            border: 1px solid #cbd5e0;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        table th {
+            background-color: #edf2f7;
+        }
+        .meta-block {
+            background-color: #f7fafc;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin:12px 0 20px;
+        }
+        .warning-block {
+            background-color: #fff5f5;
+            border-left:4px solid #e53e3e;
+            padding:14px 18px;
+            border-radius: 6px;
+            margin:16px 0;
+        }
+        .caution-block {
+            background-color: #fffaf0;
+            border-left:4px solid #dd6b20;
+            padding:14px 18px;
+            border-radius: 6px;
+            margin:16px 0;
+        }
+        .footer-note {
+            margin-top:40px;
+            font-size: 14px;
+            color:#4a5568;
+            border-top:1px solid #e2e8f0;
+            padding-top:20px;
+        }
+        /* 电池标识图标样式 */
+        .mark-icons{
+            display:flex;
+            justify-content:flex-start;
+            align-items:center;
+            gap:32px;
+            margin:12px 0 16px;
+            flex-wrap:wrap;
+        }
+        .mark-img{
+            height:70px;
+            width:auto;
+            object-fit:contain;
+        }
+        .symbol-small{
+            height:28px;
+            width:auto;
+            vertical-align:middle;
+            margin-right:8px;
+        }
+        .pdf-link-list{
+            margin-top:20px;
+        }
+        .pdf-link-list a{
+            color:#2b6cb0;
+            text-decoration:none;
+        }
+        .pdf-link-list a:hover{
+            text-decoration:underline;
+        }
+        @media(max-width:640px){
+            .container{
+                padding:22px 18px;
+            }
+            h1{
+                font-size:19px;
+            }
+        }
+/* ===== 签署区 ===== */
+.signature-section{
+    margin-top:40px;
+    padding-top:26px;
+    border-top:1px solid #e2e8f0;
+}
+.signature-section h2{
+    margin-top:0;
+}
+.sign-grid{
+    display:flex;
+    gap:48px;
+    flex-wrap:wrap;
+    margin-top:14px;
+}
+.sign-box{
+    flex:1 1 260px;
+    min-width:240px;
+}
+.sign-label{
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    color:#718096;
+    font-weight:600;
+    margin-bottom:8px;
+}
+.sign-image-wrap{
+    min-height:96px;
+    display:flex;
+    align-items:flex-end;
+    justify-content:flex-start;
+}
+.sign-img{
+    max-height:96px;
+    max-width:280px;
+    object-fit:contain;
+    display:block;
+}
+.sign-stamp{
+    max-height:120px;
+    max-width:120px;
+    object-fit:contain;
+    display:block;
+    margin-top:10px;
+    mix-blend-mode:multiply;
+}
+.sign-line{
+    border-bottom:1px solid #a0aec0;
+    margin:6px 0 8px;
+    max-width:280px;
+}
+.sign-name{
+    font-weight:600;
+    color:#1a365d;
+    margin-bottom:2px;
+}
+.sign-role{
+    font-size:13px;
+    color:#4a5568;
+    margin-bottom:0;
+}
+.sign-info p{
+    font-size:14px;
+    margin-bottom:10px;
+}
+.sign-declare{
+    margin-top:24px;
+    font-size:13px;
+    color:#4a5568;
+    line-height:1.7;
+}
+@media(max-width:640px){
+    .sign-grid{gap:26px;}
+}
+
+
+        /* ===== 页面视觉优化 ===== */
+        body { background: linear-gradient(180deg,#f3f6fa 0%,#f8fafc 260px); }
+        .container { max-width: 1040px; padding: clamp(22px,4vw,46px); border:1px solid #e7edf4; box-shadow:0 12px 36px rgba(28,48,74,.07); }
+        h1 { font-size:clamp(22px,3vw,30px); line-height:1.3; letter-spacing:-.02em; }
+        h2 { margin-top:32px; padding-bottom:9px; color:#1f3552; border-bottom:1px solid #e8edf3; }
+        h3 { color:#30445e; }
+        .meta-block { border:1px solid #e8eef5; background:#f8fafc; }
+        .warning-block,.caution-block { padding:18px 20px; }
+        .lang-bar { display:flex; justify-content:flex-end; margin-bottom:24px; position:relative; z-index:20; }
+        .language-picker { position:relative; width:230px; max-width:100%; }
+        .lang-trigger { display:flex; align-items:center; gap:10px; width:100%; padding:10px 12px; border:1px solid #d5deea; border-radius:10px; background:#fff; color:#26384d; font:inherit; font-size:14px; cursor:pointer; box-shadow:0 2px 8px rgba(20,40,70,.05); }
+        .lang-trigger:hover { border-color:#8aa8ca; }
+        .lang-trigger:focus-visible { outline:3px solid #bfdbfe; outline-offset:2px; }
+        .lang-flag { width:25px; height:18px; object-fit:cover; border-radius:3px; box-shadow:0 0 0 1px rgba(0,0,0,.10); }
+        .chevron { margin-left:auto; color:#64748b; }
+        .lang-menu { display:none; position:absolute; top:calc(100% + 7px); right:0; width:100%; max-height:340px; overflow:auto; padding:6px; background:#fff; border:1px solid #dce4ee; border-radius:11px; box-shadow:0 14px 32px rgba(15,35,60,.16); }
+        .language-picker.open .lang-menu { display:block; }
+        .lang-option { display:flex; align-items:center; gap:10px; width:100%; padding:9px 10px; border:0; border-radius:7px; background:transparent; text-align:left; color:#26384d; font:inherit; font-size:14px; cursor:pointer; }
+        .lang-option:hover,.lang-option[aria-selected="true"] { background:#eff6ff; color:#174a82; }
+        .capacity-section { margin:28px 0 30px; }
+        .capacity-section h2 { margin-top:0; }
+        .capacity-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:16px; }
+        .capacity-card { min-height:145px; display:flex; flex-direction:column; justify-content:center; padding:22px 24px; border:1px solid transparent; border-radius:14px; }
+        .capacity-blue { background:#eff6ff; border-color:#d9e8fa; color:#1d4e89; }
+        .capacity-green { background:#f0f7f2; border-color:#d9eadf; color:#28633c; }
+        .capacity-kicker { font-size:11px; font-weight:700; letter-spacing:.09em; opacity:.75; }
+        .capacity-value { margin-top:8px; font-size:clamp(27px,4vw,36px); line-height:1.15; letter-spacing:-.03em; }
+        .capacity-unit { margin-top:4px; font-size:14px; opacity:.8; }
+        .pdf-link-list a { overflow-wrap:anywhere; }
+        img { max-width:100%; }
+        @media(max-width:640px) { body { padding:12px 8px; } .container { padding:20px 16px; border-radius:10px; } .capacity-grid { grid-template-columns:1fr; } .capacity-card { min-height:118px; } .lang-bar { margin-bottom:18px; } }
+        @media print { body { background:#fff; padding:0; } .container { max-width:none; border:0; box-shadow:none; } .lang-bar { display:none; } }
+
+    
+
+        /* ===== 全站统一视觉系统：柔和背景、圆角卡片、清晰层级 ===== */
+        :root {
+            --ink: #182433;
+            --muted: #64748b;
+            --line: #e4e9ef;
+            --surface: #ffffff;
+            --soft: #f6f8fb;
+            --blue: #2f669f;
+            --blue-soft: #eff6fd;
+            --green: #347653;
+            --green-soft: #f0f7f2;
+            --amber: #a96519;
+            --amber-soft: #fff8ed;
+            --red: #b54747;
+            --red-soft: #fff3f2;
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            color: var(--ink);
+            background: linear-gradient(180deg, #f3f6fa 0, #f8fafc 360px, #f4f7fa 100%);
+            font-size: 15px;
+            line-height: 1.75;
+            padding: clamp(12px, 3vw, 32px) 14px;
+        }
+        .container {
+            max-width: 1120px;
+            padding: clamp(22px, 4vw, 48px);
+            border: 1px solid #e8edf3;
+            border-radius: 22px;
+            background: rgba(255,255,255,.97);
+            box-shadow: 0 16px 48px rgba(31, 51, 74, .075);
+        }
+        .lang-bar { margin-bottom: 26px; }
+        .language-picker { width: 250px; }
+        .lang-trigger {
+            min-height: 46px;
+            border-radius: 12px;
+            border-color: #dce4ed;
+            box-shadow: 0 3px 12px rgba(25,45,70,.055);
+        }
+        .lang-menu { max-height: min(62vh, 430px); border-radius: 14px; }
+        .lang-option { min-height: 40px; }
+        h1 {
+            color: #172f4b;
+            font-size: clamp(25px, 3.2vw, 34px);
+            line-height: 1.28;
+            letter-spacing: -.035em;
+            margin: 0 0 12px;
+        }
+        h1 + p { color: #334b66; font-size: 17px; margin-bottom: 8px; }
+        h1 + p + p {
+            color: var(--muted);
+            background: #f5f8fc;
+            border: 1px solid #e8eef5;
+            border-radius: 12px;
+            padding: 12px 15px;
+            margin: 14px 0 28px;
+        }
+        h2 {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            color: #213a56;
+            font-size: clamp(18px, 2vw, 21px);
+            line-height: 1.4;
+            margin: 38px 0 16px;
+            padding: 0 0 11px;
+            border-bottom: 1px solid var(--line);
+        }
+        h2::before {
+            content: "";
+            width: 4px;
+            height: 22px;
+            flex: 0 0 4px;
+            border-radius: 5px;
+            background: #83a9d0;
+        }
+        h3 { color: #304a66; font-size: 16px; margin: 24px 0 12px; }
+        p { margin-bottom: 13px; }
+        ul { padding-left: 22px; margin: 10px 0 18px; }
+        li { padding-left: 3px; margin-bottom: 9px; }
+        .meta-block {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px 12px;
+            padding: 17px;
+            margin: 14px 0 24px;
+            border: 1px solid #e8edf3;
+            border-radius: 16px;
+            background: #f8fafc;
+        }
+        .meta-block p {
+            min-width: 0;
+            margin: 0;
+            padding: 12px 14px;
+            border: 1px solid #edf1f5;
+            border-radius: 11px;
+            background: #fff;
+            overflow-wrap: anywhere;
+        }
+        .meta-block strong { display: block; color: #64758a; font-size: 12px; margin-bottom: 3px; }
+        .capacity-section {
+            margin: 30px 0 34px;
+            padding: 22px;
+            border: 1px solid #e2e8ee;
+            border-radius: 20px;
+            background: #fff;
+        }
+        .capacity-section h2 { margin: 0 0 17px; border: 0; padding: 0; color: #172433; font-size: 22px; }
+        .capacity-section h2::before { display: none; }
+        .capacity-grid { gap: 16px; margin: 0; }
+        .capacity-card {
+            min-height: 170px;
+            justify-content: center;
+            padding: 24px;
+            border-radius: 18px;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,.7);
+        }
+        .capacity-blue { background: #eff6fd; border-color: #e2edf8; color: #285b91; }
+        .capacity-green { background: #f0f7f2; border-color: #e1eee5; color: #326d4d; }
+        .capacity-kicker { font-size: 14px; letter-spacing: 0; font-weight: 600; }
+        .capacity-value { font-size: clamp(32px, 4vw, 40px); margin-top: 12px; }
+        .capacity-unit { font-size: 17px; margin-top: 8px; }
+        .warning-block, .caution-block {
+            border: 1px solid transparent;
+            border-left-width: 4px;
+            border-radius: 14px;
+            padding: 20px 22px;
+            margin: 16px 0 20px;
+        }
+        .warning-block { background: var(--red-soft); border-color: #f4d9d6; border-left-color: #d66b64; }
+        .caution-block { background: var(--amber-soft); border-color: #f2e4cd; border-left-color: #d69a4c; }
+        .warning-block > strong, .caution-block > strong { display: inline-block; margin-bottom: 7px; font-size: 15px; }
+        .warning-block ul, .caution-block ul { margin-bottom: 0; }
+        .mark-icons {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            align-items: center;
+            margin: 16px 0 20px;
+        }
+        .mark-img {
+            width: 100%;
+            height: 92px;
+            padding: 14px;
+            border: 1px solid #e8edf2;
+            border-radius: 13px;
+            background: #fff;
+            object-fit: contain;
+        }
+        .symbol-small { width: 28px; height: 28px; object-fit: contain; padding: 2px; }
+        .pdf-link-list { margin-top: 14px; }
+        .pdf-link-list ul {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            padding: 0;
+            list-style: none;
+        }
+        .pdf-link-list li { margin: 0; min-width: 0; }
+        .pdf-link-list a {
+            display: flex;
+            align-items: center;
+            min-height: 52px;
+            padding: 11px 14px;
+            border: 1px solid #e5ebf2;
+            border-radius: 11px;
+            background: #f9fbfd;
+            color: #315f91;
+            font-size: 13px;
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+            text-decoration: none;
+            transition: background .18s ease, border-color .18s ease, transform .18s ease;
+        }
+        .pdf-link-list a::before { content: "PDF"; flex: 0 0 auto; margin-right: 10px; padding: 3px 6px; border-radius: 5px; background: #eaf1fa; color: #3d6b9e; font-size: 10px; font-weight: 800; }
+        .pdf-link-list a:hover { background: #f0f6fd; border-color: #cbdced; transform: translateY(-1px); }
+        .footer-note {
+            margin-top: 42px;
+            padding: 24px 0 0;
+            border-top: 1px solid var(--line);
+            color: #64748b;
+        }
+        .signature-section {
+            margin-top: 26px;
+            padding: 22px;
+            border: 1px solid #e5ebf1;
+            border-radius: 16px;
+            background: #f8fafc;
+        }
+        .signature-section h2 { margin-top: 0; }
+        .sign-grid { gap: 22px; }
+        .sign-box { padding: 17px; border: 1px solid #e8edf3; border-radius: 12px; background: #fff; }
+        .sign-info p { overflow-wrap: anywhere; }
+        .sign-declare { margin-bottom: 0; }
+        img { max-width: 100%; }
+        @media (max-width: 700px) {
+            body { padding: 10px 7px; }
+            .container { padding: 20px 15px; border-radius: 16px; }
+            .meta-block { grid-template-columns: 1fr; padding: 11px; gap: 8px; }
+            .capacity-section { padding: 16px; border-radius: 16px; }
+            .capacity-grid { grid-template-columns: 1fr; }
+            .capacity-card { min-height: 135px; }
+            .mark-icons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .pdf-link-list ul { grid-template-columns: 1fr; }
+            .language-picker { width: min(250px, 100%); }
+            .sign-box { min-width: 100%; }
+        }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { max-width: none; border: 0; border-radius: 0; box-shadow: none; }
+            .lang-bar { display: none; }
+            .capacity-card, .meta-block, .warning-block, .caution-block, .pdf-link-list a { break-inside: avoid; }
+        }
+
+
+        /* ===== 纵向分区布局：内容按主题分组，不做整页左右对照 ===== */
+        /* 基本信息与制造商信息：每个主题一个整体区域，字段自然排列，不再拆成独立小卡片 */
+        .meta-block {
+            display: block;
+            padding: 10px 22px;
+            margin: 14px 0 26px;
+            border: 1px solid #e6ebf0;
+            border-radius: 16px;
+            background: #f8fafc;
+        }
+        .meta-block p {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            width: 100%;
+            margin: 0;
+            padding: 13px 2px;
+            border: 0;
+            border-bottom: 1px solid #e7edf2;
+            border-radius: 0;
+            background: transparent;
+            overflow-wrap: anywhere;
+        }
+        .meta-block p:last-child { border-bottom: 0; }
+        .meta-block strong {
+            display: inline-block;
+            flex: 0 0 auto;
+            min-width: 135px;
+            margin: 0;
+            color: #64758a;
+            font-size: 14px;
+            font-weight: 650;
+        }
+        .meta-block p span { min-width: 0; }
+        /* 容量区：桌面端左右对称并排，移动端自动上下排列 */
+        .capacity-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+            align-items: stretch;
+        }
+        .capacity-card {
+            min-width: 0;
+            min-height: 170px;
+            padding: 24px;
+        }
+        /* 每个主题区域保持独立层次与适度留白 */
+        .warning-block, .caution-block, .signature-section {
+            margin-top: 18px;
+        }
+        .pdf-link-list ul {
+            grid-template-columns: 1fr;
+        }
+        @media (min-width: 900px) {
+            .container { max-width: 980px; }
+        }
+        @media (max-width: 700px) {
+            .meta-block { padding: 8px 14px; }
+            .meta-block p { display: block; padding: 11px 2px; }
+            .meta-block strong { display: block; min-width: 0; margin-bottom: 3px; }
+            .capacity-grid { grid-template-columns: 1fr; }
+            .capacity-card { min-height: 120px; }
+        }
+
+</style>
+</head>
+<body>
+<div class="container">
+    <!-- 多语言切换：27 个欧盟成员国代表语言 + 简体中文 -->
+    <div class="lang-bar">
+      <div class="language-picker" id="languagePicker">
+        <button class="lang-trigger" id="langTrigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <img src="https://flagcdn.com/w40/cn.png" alt="" class="lang-flag" id="selectedFlag">
+          <span id="selectedLanguage">简体中文</span><span class="chevron" aria-hidden="true">▾</span>
+        </button>
+        <div class="lang-menu" id="langMenu" role="listbox" aria-label="选择语言"></div>
+      </div>
+    </div>
+
+    <h1 data-i18n="title">欧盟电池法规信息</h1>
+    <p><strong data-i18n="subTitle">CR2032 锂锰纽扣电池（不可充电）</strong></p>
+    <p data-i18n="complianceLine">符合欧盟《电池和废电池法规》（EU）2023/1542。制造商：洛阳安信新能源科技有限公司、武汉力信新能源科技有限公司。</p>
+
+    <h2 data-i18n="generalInfo">基本信息</h2>
+    <div class="meta-block">
+        <p><strong data-i18n="batName">电池名称：</strong> <span data-i18n="batNameVal">锂锰纽扣电池（不可充电）</span></p>
+        <p><strong data-i18n="cat">类别：</strong> <span data-i18n="catVal">便携式电池</span></p>
+        <p><strong data-i18n="chem">化学体系：</strong> <span>Li‑MnO₂</span></p>
+        <p><strong data-i18n="model">型号：</strong> <span>CR2032</span></p>
+        <p><strong data-i18n="volt">标称电压：</strong> <span>3.0V</span></p>
+        <p><strong data-i18n="shelf">储存期限：</strong> <span data-i18n="shelfVal">在正常储存条件下，自交付之日起一年内保持初始容量的 98%。</span></p>
+        <p><strong data-i18n="origin">原产国：</strong> <span data-i18n="originVal">中国</span></p>
+        <p><strong data-i18n="weight">参考重量：</strong> <span data-i18n="weightVal">2.6–2.8 克（仅供参考）</span></p>
+        <p><strong data-i18n="brand">商标／品牌名称：</strong> <span>ETEnergy／无品牌／OEM 品牌</span></p>
+    </div>
+
+    <h3 data-i18n="mfr">制造商信息</h3>
+    <div class="meta-block">
+        <p><strong data-i18n="mfrName">制造商名称：</strong> 洛阳安信新能源科技有限公司；武汉力信新能源科技有限公司</p>
+        <p><strong data-i18n="addr">地址：</strong> 中国河南省洛阳市洛龙区佃庄镇东大郊村安信工业园；武汉市黄陂区前川工业园</p>
+        <p><strong data-i18n="zip">邮政编码：</strong> 471942</p>
+        <p><strong>电子邮箱：</strong> hl448925760@gmail.com</p>
+    </div>
+
+    <section class="capacity-section" aria-labelledby="capacityHeading">
+      <h2 id="capacityHeading" data-i18n="charSheet">电池容量范围</h2>
+      <div class="capacity-grid">
+        <article class="capacity-card capacity-blue">
+          <span class="capacity-kicker">容量范围 01</span>
+          <strong class="capacity-value">90~150</strong>
+          <span class="capacity-unit">mAh</span>
+        </article>
+        <article class="capacity-card capacity-green">
+          <span class="capacity-kicker">容量范围 02</span>
+          <strong class="capacity-value">150~240</strong>
+          <span class="capacity-unit">mAh</span>
+        </article>
+      </div>
+    </section>
+
+    <h2 data-i18n="hazSub">有害物质声明</h2>
+    <p><strong data-i18n="hazCompl">有害物质合规声明</strong></p>
+    <p data-i18n="hazComplDesc">本产品符合欧盟《电池和废电池法规》（EU）2023/1542 附件 I 规定的相关重金属含量限值：</p>
+    <ul>
+        <li>汞（Hg）：未检出</li>
+        <li>镉（Cd）：未检出</li>
+        <li>铅（Pb）：未检出</li>
+    </ul>
+
+    <p><strong data-i18n="extAgent">适用灭火剂</strong><br>
+        <span data-i18n="extAgentVal">大量水、干粉灭火剂或二氧化碳。</span></p>
+
+    <p><strong data-i18n="rawMat">关键原材料</strong><br>
+        Lithium, Manganese, Graphite</p>
+
+    <h2 data-i18n="marking">产品标识</h2>
+    <div class="mark-icons">
+      <img src="CE.png" alt="CE 标志" class="mark-img">
+      <img src="cross‑wheelbin.png" alt="带叉的轮式垃圾桶标志" class="mark-img">
+      <img src="no‑children.png" alt="请置于儿童接触不到的地方" class="mark-img">
+      <img src="no‑recharge.png" alt="禁止充电" class="mark-img">
+    </div>
+    <p><strong data-i18n="warnKid">请置于儿童接触不到的地方</strong>‑ <span data-i18n="warnKidText">吞咽电池可能导致化学灼伤、软组织穿孔，甚至死亡。吞咽后可能在 2 小时内造成严重灼伤。如发生吞咽，请立即就医。</span></p>
+
+
+    <h2 data-i18n="warnCaution">警告与注意事项</h2>
+    <div class="warning-block">
+        <strong data-i18n="warning">警告</strong>
+        <ul>
+            <li data-i18n="w1">本电池为不可充电电池。尝试充电可能导致电解液泄漏或损坏设备。</li>
+            <li data-i18n="w2">安装电池时必须确保正（＋）、负（－）极方向正确，否则可能导致电池反向充电或过度放电。</li>
+            <li data-i18n="w3">禁止使电池短路、加热、投入火中或拆解电池。</li>
+            <li data-i18n="w4">禁止强制放电，否则可能导致内部产气过多，引起鼓胀、泄漏甚至爆炸。</li>
+            <li data-i18n="w5">新旧电池不得混用；更换电池时，建议同时更换全部电池，并使用相同品牌和型号的电池。</li>
+            <li data-i18n="w6">电量耗尽的电池应及时从电池仓中取出，以防过度放电造成泄漏并损坏设备。</li>
+            <li data-i18n="w7">禁止直接对电池进行焊接，以免损坏电池。</li>
+            <li data-i18n="w8">请将电池置于儿童接触不到的地方，防止误吞；如发生误吞事故，应立即就医。</li>
+            <li data-i18n="w9">不得拆解或使电池变形。</li>
+            <li data-i18n="w10">请勿将电池与钥匙、硬币等金属物品一起存放或携带，以免发生短路。</li>
+            <li data-i18n="w11">请勿将电池浸入水中或置于高湿度环境中。</li>
+            <li data-i18n="w12">请勿尝试改装电池或直接焊接电池。</li>
+            <li data-i18n="w13">如发生电池泄漏，请避免泄漏物接触皮肤和眼睛。如不慎接触，请立即用大量清水冲洗并就医。</li>
+        </ul>
+    </div>
+
+    <div class="caution-block">
+        <strong data-i18n="caution">注意</strong>
+        <ul>
+            <li data-i18n="c1">如果电池泄漏物进入眼睛，应立即用流动清水持续冲洗至少 15 分钟，并马上就医。</li>
+            <li data-i18n="c2">如果电池在使用或储存过程中出现异味、发热、变色、变形或其他异常现象，应立即将电池从设备中取出，并按规定妥善处置。</li>
+            <li data-i18n="c3">请勿混用不同类型、不同品牌或容量差异较大的电池。</li>
+            <li data-i18n="c4">避免将电池暴露于极端高温环境中，例如阳光直射处或暖气设备附近。</li>
+        </ul>
+    </div>
+
+    <h2 data-i18n="wasteTitle">一次电池废弃预防与管理信息</h2>
+    <p data-i18n="wasteIntro">根据欧盟电池相关法规及废物框架指令的要求，对于在欧盟成员国境内供应的一次电池（不可充电电池），生产者或其授权的生产者责任组织应向最终用户和经销商提供以下信息：</p>
+
+    <h3 data-i18n="secA">（a）最终用户在废弃物预防中的作用</h3>
+    <p data-i18n="secAText">请按照设备制造商的说明正确安装和使用电池。避免在极端温度或高湿度环境中储存或使用电池。对于长期不使用的设备，应取出电池，以防泄漏或不必要的放电。一次电池不可充电，请勿尝试充电，否则可能导致泄漏或破裂。电池电量耗尽后，请将其送至指定回收点，以便进行材料回收或再利用。</p>
+
+    <h3 data-i18n="secB">（b）最终用户在分类收集中的作用（第 64 条）</h3>
+    <p data-i18n="secBText">最终用户有义务将废旧电池与其他生活垃圾分开收集。不得将电池投入未分类的城市生活垃圾，也不得随意丢弃。分类收集有助于妥善处理并回收资源（例如锌、锰、钢和锂），符合欧盟环境保护目标。</p>
+
+    <h3 data-i18n="secC">（c）分类收集、回收接收点、收集点、再使用准备、再利用及处理</h3>
+    <p data-i18n="secCText">废旧电池可通过以下渠道交回：零售网点的电池回收箱、市政回收中心或指定电池收集点。收集后的电池将进行分类、预处理（包括电解液中和）和材料回收。一次电池通常不适合再次使用或改作他用，但应尽可能提高材料回收率。</p>
+
+    <h3 data-i18n="secD">（d）废旧电池处理安全说明</h3>
+    <p data-i18n="secDText">请勿将废旧电池与金属物品放在一起，以防短路。如果电池出现泄漏（例如白色或结晶状残留物）、变形或过热迹象，请佩戴防护手套进行处理，并将其单独放入塑料袋中存放。切勿将电池投入火中，以免引起爆炸或释放有害气体。请将电池置于儿童接触不到的地方。如发生误吞，请立即就医。</p>
+
+    <h3 data-i18n="secE">（e）标签和标志的含义（第 13 条）</h3>
+    <ul>
+        <li>
+          <img src="cross‑wheelbin.png" alt="带叉的轮式垃圾桶标志" class="symbol-small">
+          <strong data-i18n="sym1">带叉的轮式垃圾桶标志 symbol:</strong> <span data-i18n="sym1Text">表示电池不得与未分类的生活垃圾一起丢弃，必须单独分类收集。</span>
+        </li>
+        <li>
+          <img src="CE.png" alt="CE 标志ing" class="symbol-small">
+          <strong data-i18n="sym2">CE 标志ing:</strong> <span data-i18n="sym2Text">表示电池（或其预定使用的设备）符合适用的欧盟健康、安全和环境保护要求。</span>
+        </li>
+        <li>
+          <img src="no‑children.png" alt="请置于儿童接触不到的地方 symbol" class="symbol-small">
+          <strong data-i18n="sym3">请置于儿童接触不到的地方 symbol:</strong> <span data-i18n="sym3Text">用于警示防止儿童，尤其是幼儿误吞或不当接触电池。</span>
+        </li>
+        <li>
+          <img src="no‑recharge.png" alt="禁止充电标志" class="symbol-small">
+          <strong data-i18n="sym4">禁止充电标志：</strong> <span data-i18n="sym4Text">本电池不可充电；尝试充电可能导致泄漏或爆炸。</span>
+        </li>
+    </ul>
+
+    <h3 data-i18n="secF">（f）物质对环境和人体健康的影响</h3>
+    
+    <p data-i18n="secFText">一次电池含有多种材料（如锌、锰、锂等）。如果处置不当（例如填埋或焚烧），电解液可能泄漏并造成土壤和水体污染，重金属也可能在环境中累积。吞咽电池可能造成人身伤害，因此应将电池置于儿童接触不到的地方。不当处置会增加环境负担、浪费可回收材料，并可能在废物处理过程中引发火灾或人身伤害。泄漏的电池可能造成化学灼伤，处理时务必小心。</p>
+    <h3 data-i18n="secG">（g）REACH 限制声明</h3>
+    <p data-i18n="secGText">本产品符合欧盟《化学品注册、评估、授权和限制法规》（REACH，法规（EC）第 1907/2006 号）附件 XVII 中规定的相关限制要求。</p>
+    <p data-i18n="wasteEnd">提供本信息旨在帮助最终用户按照欧盟废物管理法规的要求，负责任地使用和处置电池。</p>
+    
+
+    <h2 data-i18n="legis">法规符合性</h2>
+    <p data-i18n="legisText">上述信息依据以下法规编制：《欧洲议会和理事会 2023 年 7 月 12 日关于电池和废电池的法规》（EU）2023/1542。该法规旨在协调成员国关于电池可持续性、安全以及标签和信息要求的相关法律。本电池经评估，符合该法规第 6 条和第 13 条中适用于本产品的相关要求。</p>
+
+    <p><strong data-i18n="supNote">供应商责任说明：</strong> <span data-i18n="supNoteText">我们理解，在欧洲经济区（EEA）销售的含电池设备的原始设备制造商（OEM），或将电池作为替换部件供应的 OEM，负责编制符合性声明（DoC）及技术文件（TDC）。作为第 39 条所述的电池供应商，我们将向作为制造商的客户提供本文件所载信息，供其编制相关文件时参考。</span></p>
+
+    <p><strong data-i18n="disclaim">免责声明：</strong> <span data-i18n="disclaimText">以上信息由安信根据当前产品特性及欧盟法规要求提供。如法律要求修订或产品特性发生变化，本信息可能相应调整。安信保留随时修改本文件内容的权利，恕不另行通知。</span></p>
+
+    <h2 data-i18n="cert">相关认证与测试文件</h2>
+    <ul>
+        <li>EN 60086-4 安全测试报告</li>
+        <li>UN38.3 运输安全测试报告</li>
+        <li>欧盟符合性声明（EU DoC）</li>
+        <li>有害物质测试报告——RoHS 2.0</li>
+        <li>IEC 60086-4:2025 一次电池第 4 部分：锂电池安全要求</li>
+        <li data-i18n="certNote">根据法规（EU）2023/1542 第 19 条和第 20 条，本声明基于能够确保正确加贴 CE 标志的内部质量保证和设计流程。本符合性声明由制造商独自承担责任并签发。</li>
+    </ul>
+
+    <!-- 新增PDF链接，不替换原有内容 -->
+    <h2 data-i18n="attachPdf">相关 PDF 文件</h2>
+    <div class="pdf-link-list">
+        <ul>
+            <li><a href="Declaration of Conformity-CR2032.pdf" target="_blank" rel="noopener noreferrer">CR2032 电池符合性声明.pdf</a></li>
+            <li><a href="CE Certificate.pdf" target="_blank" rel="noopener noreferrer">CE 证书.pdf</a></li>
+            <li><a href="CE Test Report .pdf" target="_blank" rel="noopener noreferrer">CE 测试报告.pdf</a></li>
+            <li><a href="CR2032 Drop Test Report.pdf" target="_blank" rel="noopener noreferrer">CR2032 跌落测试报告.pdf</a></li>
+            <li><a href="CR2032 Stacking Test.pdf" target="_blank" rel="noopener noreferrer">CR2032 堆叠测试报告.pdf</a></li>
+            <li><a href="CR2032 Test Summary.pdf" target="_blank" rel="noopener noreferrer">CR2032 测试摘要.pdf</a></li>
+            <li><a href="CR2032-Hazard Classification and Identification Report for Transport of Goods By Air.pdf" target="_blank" rel="noopener noreferrer">CR2032 空运货物危险性分类与鉴定报告.pdf</a></li>
+            <li><a href="CR2032-Hazard Classification and Identification Report for Transport of Goods By Sea.pdf" target="_blank" rel="noopener noreferrer">CR2032 海运货物危险性分类与鉴定报告.pdf</a></li>
+            <li><a href="CR2032-ROHS Cert.pdf" target="_blank" rel="noopener noreferrer">CR2032 RoHS 证书.pdf</a></li>
+            <li><a href="CR2032-ROHS Rep.pdf" target="_blank" rel="noopener noreferrer">CR2032 RoHS 测试报告.pdf</a></li>
+            <li><a href="CR2032-SDS.pdf" target="_blank" rel="noopener noreferrer">CR2032 安全数据表（SDS）.pdf</a></li>
+            <li><a href="CR2032-SGS.pdf" target="_blank" rel="noopener noreferrer">CR2032 SGS 测试报告.pdf</a></li>
+            <li><a href="CR2032-UN38.3.pdf" target="_blank" rel="noopener noreferrer">CR2032 UN38.3 测试报告.pdf</a></li>
+            <li><a href="IEC 60086-4_test report.pdf" target="_blank" rel="noopener noreferrer">IEC 60086-4 测试报告.pdf</a></li>
+            <li><a href="IEC_EN 60086-1 & -2 test report.pdf" target="_blank" rel="noopener noreferrer">IEC/EN 60086-1 和 60086-2 测试报告.pdf</a></li>
+        </ul>
+    </div>
+
+    <div class="footer-note">
+        
+        <p>出具单位：洛阳安信新能源科技有限公司、武汉力信新能源科技有限公司</p>
+        <p>电子邮箱： hl448925760@gmail.com</p>
+
+            <!-- ===== 签署区（页面最末） ===== -->
+    <section class="signature-section">
+        <h2 data-i18n="signTitle">签署与授权</h2>
+
+        <div class="sign-grid">
+            <!-- 左：签字 -->
+            <div class="sign-box">
+                <div class="sign-label" data-i18n="signLabel">授权签字</div>
+                <div class="sign-image-wrap">
+                    <img src="signature.png" alt="授权签字"
+                         class="sign-img" onerror="this.style.display='none'">
+                </div>
+                <div class="sign-line"></div>
+                <p class="sign-name">[授权代表姓名]</p>
+                <p class="sign-role" data-i18n="signRole">授权代表</p>
+            </div>
+
+            <!-- 右：公司与日期 -->
+            <div class="sign-box sign-info">
+                <div class="sign-label" data-i18n="sign公司">公司</div>
+                <p>洛阳安信新能源科技有限公司、武汉力信新能源科技有限公司</p>
+
+                <div class="sign-label" data-i18n="sign日期">日期</div>
+                <p>2026-9-1</p>
+
+                <!-- 可选：公章图，没有就删掉这段 -->
+                
+            </div>
+        </div>
+
+        <p class="sign-declare" data-i18n="signDeclare">
+            本文件已经制造商授权代表审核并签署。
+        </p>
+    </section>
+    </div>
+</div>
+
+<div id="google_translate_element" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"></div>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" defer></script>
+<script>
+(() => {
+  "use strict";
+  const LANGUAGES = [
+    { country:"gb", label:"English", code:"en", flag:"gb" },
+    { country:"at", label:"Österreich · Deutsch", code:"de", flag:"at" },
+    { country:"be", label:"Belgique · Nederlands", code:"nl", flag:"be" },
+    { country:"bg", label:"България · Български", code:"bg", flag:"bg" },
+    { country:"cy", label:"Κύπρος · Ελληνικά", code:"el", flag:"cy" },
+    { country:"cz", label:"Česko · Čeština", code:"cs", flag:"cz" },
+    { country:"hr", label:"Hrvatska · Hrvatski", code:"hr", flag:"hr" },
+    { country:"dk", label:"Danmark · Dansk", code:"da", flag:"dk" },
+    { country:"ee", label:"Eesti · Eesti", code:"et", flag:"ee" },
+    { country:"fi", label:"Suomi · Suomi", code:"fi", flag:"fi" },
+    { country:"fr", label:"France · Français", code:"fr", flag:"fr" },
+    { country:"de", label:"Deutschland · Deutsch", code:"de", flag:"de" },
+    { country:"gr", label:"Ελλάδα · Ελληνικά", code:"el", flag:"gr" },
+    { country:"hu", label:"Magyarország · Magyar", code:"hu", flag:"hu" },
+    { country:"ie", label:"Éire · Gaeilge", code:"ga", flag:"ie" },
+    { country:"it", label:"Italia · Italiano", code:"it", flag:"it" },
+    { country:"lv", label:"Latvija · Latviešu", code:"lv", flag:"lv" },
+    { country:"lt", label:"Lietuva · Lietuvių", code:"lt", flag:"lt" },
+    { country:"lu", label:"Lëtzebuerg · Lëtzebuergesch", code:"lb", flag:"lu" },
+    { country:"mt", label:"Malta · Malti", code:"mt", flag:"mt" },
+    { country:"nl", label:"Nederland · Nederlands", code:"nl", flag:"nl" },
+    { country:"pl", label:"Polska · Polski", code:"pl", flag:"pl" },
+    { country:"pt", label:"Portugal · Português", code:"pt", flag:"pt" },
+    { country:"ro", label:"România · Română", code:"ro", flag:"ro" },
+    { country:"sk", label:"Slovensko · Slovenčina", code:"sk", flag:"sk" },
+    { country:"si", label:"Slovenija · Slovenščina", code:"sl", flag:"si" },
+    { country:"es", label:"España · Español", code:"es", flag:"es" },
+    { country:"se", label:"Sverige · Svenska", code:"sv", flag:"se" },
+    { country:"cn", label:"简体中文", code:"zh-CN", flag:"cn" }
+  ];
+
+  const picker = document.getElementById("languagePicker");
+  const trigger = document.getElementById("langTrigger");
+  const menu = document.getElementById("langMenu");
+  const selectedFlag = document.getElementById("selectedFlag");
+  const selectedLabel = document.getElementById("selectedLanguage");
+  let translateReady = false;
+  let pendingCode = "zh-CN";
+
+  const flagUrl = country => `https://flagcdn.com/w40/${country}.png`;
+  function renderMenu() {
+    const fragment = document.createDocumentFragment();
+    LANGUAGES.forEach(item => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "lang-option";
+      button.role = "option";
+      button.dataset.code = item.code;
+      button.dataset.country = item.country;
+      button.innerHTML = `<img class="lang-flag" src="${flagUrl(item.flag)}" alt=""><span></span>`;
+      button.querySelector("span").textContent = item.label;
+      button.addEventListener("click", () => chooseLanguage(item));
+      fragment.appendChild(button);
+    });
+    menu.replaceChildren(fragment);
+  }
+
+  function applyGoogleLanguage(code) {
+    pendingCode = code;
+    if (!translateReady) return;
+    const combo = document.querySelector(".goog-te-combo");
+    if (!combo) return;
+    combo.value = code;
+    combo.dispatchEvent(new Event("change", { bubbles:true }));
+  }
+
+  function chooseLanguage(item) {
+    selectedFlag.src = flagUrl(item.flag);
+    selectedLabel.textContent = item.label;
+    document.documentElement.lang = item.code;
+    menu.querySelectorAll(".lang-option").forEach(button => {
+      button.setAttribute("aria-selected", String(button.dataset.country === item.country));
+    });
+    picker.classList.remove("open");
+    trigger.setAttribute("aria-expanded", "false");
+    // 不保存用户上次选择：每次重新打开网页都从简体中文开始。
+    applyGoogleLanguage(item.code);
+  }
+
+  trigger.addEventListener("click", () => {
+    const open = picker.classList.toggle("open");
+    trigger.setAttribute("aria-expanded", String(open));
+  });
+  document.addEventListener("click", event => {
+    if (!picker.contains(event.target)) {
+      picker.classList.remove("open");
+      trigger.setAttribute("aria-expanded", "false");
+    }
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      picker.classList.remove("open");
+      trigger.setAttribute("aria-expanded", "false");
+      trigger.focus();
+    }
+  });
+
+  window.googleTranslateElementInit = function () {
+    if (!window.google || !google.translate) return;
+    new google.translate.TranslateElement({
+      // 页面原始文案已改为简体中文，切换时以中文为源语言。
+      pageLanguage:"zh-CN",
+      includedLanguages:"en,de,nl,bg,el,cs,hr,da,et,fi,fr,hu,ga,it,lv,lt,lb,mt,pl,pt,ro,sk,sl,es,sv,zh-CN",
+      autoDisplay:false
+    }, "google_translate_element");
+    translateReady = true;
+    applyGoogleLanguage(pendingCode);
+  };
+
+  renderMenu();
+  // 每次打开页面均默认简体中文；不读取上次语言选择。
+  const initial = LANGUAGES.find(item => item.country === "cn");
+  chooseLanguage(initial);
+})();
+</script>
+</body>
+</html>  需要语言切换里面加入这27个国家的语言和中文，并配上国旗，优化一下代码结构吧，翻译要准确
